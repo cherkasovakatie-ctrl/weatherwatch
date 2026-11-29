@@ -1,15 +1,15 @@
 period,start,temp_f,precip_chance,wind,forecast,is_day
-This Afternoon,2026-11-28 14:00,78,0,0 to 5 mph SE,Mostly Sunny,True
-Tonight,2026-11-28 18:00,54,0,0 to 5 mph E,Mostly Cloudy,False
-Sunday,2026-11-29 06:00,74,7,0 to 5 mph SE,Mostly Sunny,True
-Sunday Night,2026-11-29 18:00,57,53,0 to 5 mph S,Light Rain Likely,False
-Monday,2026-11-30 06:00,69,53,0 to 5 mph SSE,Light Rain Likely then Chance Rain Showers,True
-Monday Night,2026-11-30 18:00,54,98,5 to 10 mph SSE,Rain,False
-Tuesday,2026-12-01 06:00,65,98,5 to 15 mph ESE,Rain,True
-Tuesday Night,2026-12-01 18:00,50,85,10 to 15 mph NNE,Light Rain,False
-Wednesday,2026-12-02 06:00,71,10,0 to 10 mph NNE,Sunny,True
-Wednesday Night,2026-12-02 18:00,49,0,0 to 5 mph E,Mostly Clear,False
-Thursday,2026-12-03 06:00,70,18,0 to 5 mph ESE,Mostly Sunny then Slight Chance Light Rain,True
-Thursday Night,2026-12-03 18:00,51,39,0 to 5 mph E,Chance Light Rain,False
-Friday,2026-12-04 06:00,68,39,0 to 5 mph ESE,Chance Light Rain,True
-Friday Night,2026-12-04 18:00,48,39,5 to 10 mph NE,Chance Light Rain,False
+This Afternoon,2026-11-29 14:00,74,7,5 mph S,Partly Sunny,True
+Tonight,2026-11-29 18:00,57,64,0 to 5 mph S,Light Rain Likely,False
+Monday,2026-11-30 06:00,69,64,0 to 5 mph S,Light Rain Likely then Chance Rain Showers,True
+Monday Night,2026-11-30 18:00,54,100,5 to 10 mph SSE,Rain,False
+Tuesday,2026-12-01 06:00,64,100,10 to 15 mph ESE,Heavy Rain,True
+Tuesday Night,2026-12-01 18:00,51,99,10 to 15 mph NNE,Rain,False
+Wednesday,2026-12-02 06:00,71,3,0 to 10 mph WNW,Sunny,True
+Wednesday Night,2026-12-02 18:00,50,1,0 to 5 mph NNE,Mostly Clear,False
+Thursday,2026-12-03 06:00,70,25,0 to 5 mph ESE,Mostly Sunny then Chance Light Rain,True
+Thursday Night,2026-12-03 18:00,52,71,0 to 5 mph SE,Light Rain Likely,False
+Friday,2026-12-04 06:00,66,71,0 to 5 mph SSE,Light Rain Likely,True
+Friday Night,2026-12-04 18:00,47,54,5 mph WNW,Chance Light Rain,False
+Saturday,2026-12-05 06:00,67,12,0 to 5 mph E,Sunny,True
+Saturday Night,2026-12-05 18:00,46,27,5 mph NNE,Partly Cloudy then Chance Light Rain,False
