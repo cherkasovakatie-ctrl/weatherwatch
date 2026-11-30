@@ -1,14 +1,14 @@
 {
- "updated": "31 October 2026",
- "updated_iso": "2026-10-31",
+ "updated": "30 November 2026",
+ "updated_iso": "2026-11-30",
  "datasets": [
   {
    "id": "ace_season",
    "file": "ace_season.csv",
    "title": "2026 tropical cyclone season to date",
-   "description": "Colorado State University real-time season-to-date statistics by basin. ACE and its climatological value for the same date from CSU's ACE-to-date vs climatology files (observed to 22 Oct 2026; South Indian ACE from the CSU storm table, because its climatology file ends on 4 Oct); storm counts from the CSU storm tables (named = all listed storms, hurricanes/typhoons ≥ 64 kt, majors ≥ 96 kt) as of 23 Oct; count climatologies are those read on 13 Oct 2026.",
-   "updated": "2026-10-23",
-   "bytes": 531
+   "description": "Colorado State University real-time season-to-date statistics by basin. ACE and its 1991–2020 climatological value for the same date from CSU's ACE-to-date vs climatology files (observed to 29 Nov 2026); storm counts from the CSU storm tables (named = all listed storms, hurricanes/typhoons ≥ 64 kt, majors ≥ 96 kt) as of 30 Nov; count climatologies are still those read on 13 Oct 2026 (the to-date normals for late November are higher).",
+   "updated": "2026-11-30",
+   "bytes": 526
   },
   {
    "id": "alignment_calendar",
@@ -32,7 +32,7 @@
    "title": "Annual hazards and ENSO, 1950–2025",
    "description": "One row per year: ONI (Aug–Oct, DJF, annual mean), accumulated cyclone energy by basin (NHC HURDAT2 to 2025; JTWC via IBTrACS, final data to Nov 2024), USGS M6+ earthquake counts (all, Gardner–Knopoff mainshocks, M7+), Smithsonian GVP confirmed eruption starts (all, VEI 3+, VEI 4+) and 21-year-trend residuals.",
    "updated": "2026-10-11",
-   "bytes": 7888
+   "bytes": 7811
   },
   {
    "id": "antarctic_stations",
@@ -40,7 +40,7 @@
    "title": "Antarctic station temperatures",
    "description": "Annual mean 2 m temperature anomaly vs 1981–2010 at South Pole, Vostok, Halley and Faraday/Vernadsky, 1958–2025. ERA5 reanalysis at station coordinates via Open-Meteo archive; pre-1979 values less constrained.",
    "updated": "2026-10-12",
-   "bytes": 1950
+   "bytes": 1881
   },
   {
    "id": "ao_aao",
@@ -56,8 +56,8 @@
    "file": "ar_watch.csv",
    "title": "Atmospheric river watch",
    "description": "Daily maximum total column water vapour (mm) and daily rain total for the San Fernando Valley, offshore Southern California and San Francisco: past 7 days and 16-day forecast, Open-Meteo best-match blend. Points: San Fernando Valley 34.165°N 118.396°W, offshore Southern California 33.5°N 119.5°W, San Francisco 37.77°N 122.42°W.",
-   "updated": "2026-10-23",
-   "bytes": 1476
+   "updated": "2026-11-30",
+   "bytes": 1478
   },
   {
    "id": "atmosphere_monthly",
@@ -65,7 +65,7 @@
    "title": "Monthly atmospheric indices",
    "description": "SOI (standardized, CPC units) and its centred 3-month mean, Equatorial SOI, Darwin and Tahiti pressure anomalies, 850 mb trade wind indices, 200 mb wind anomaly, OLR, QBO and 500 mb temperature. From the project data sheet 'Weather Watch_NOAA source data' (mirrors NOAA CPC index files), read 11 Oct 2026. The column trades_central_ms is the actual central-Pacific 850 mb wind speed in m/s (CPC original-data block), not an anomaly and not a standardized value.",
    "updated": "2026-10-11",
-   "bytes": 70529
+   "bytes": 69595
   },
   {
    "id": "blob_boxes",
@@ -89,7 +89,7 @@
    "file": "cdec_reservoirs.csv",
    "title": "California reservoirs",
    "description": "California Data Exchange Center daily reservoir report (RES): storage, % of capacity and % of the historical average for the date, for the ten largest reservoirs plus Pyramid, Castaic and Lake Perris. Refreshed daily from the latest report (its date is the dataset's data_through); a reservoir with no value in that report is left blank.",
-   "updated": "2026-11-29",
+   "updated": "2026-11-30",
    "bytes": 540,
    "data_through": "2026-11-28"
   },
@@ -98,8 +98,8 @@
    "file": "coast_hourly.csv",
    "title": "Los Angeles water level and Santa Ana gauge, hourly",
    "description": "NOAA CO-OPS 9410660 observed vs predicted water level (ft MLLW, local time, half-hourly) and Open-Meteo sea-level pressure difference LAX minus Tonopah (hPa) with LAX gusts (mph) and humidity, Pacific time; forecast = 1 for forecast hours.",
-   "updated": "2026-10-23",
-   "bytes": 24760
+   "updated": "2026-11-30",
+   "bytes": 24735
   },
   {
    "id": "coral_dhw",
@@ -124,7 +124,7 @@
    "title": "Correlation tests",
    "description": "Pearson and Spearman correlations for twelve pairs from the annual table, effective sample size (Bretherton lag-1 adjustment), t-test p-value and a 3-year block-permutation p-value (5,000 permutations). Computed by Claude in Python.",
    "updated": "2026-10-11",
-   "bytes": 1226
+   "bytes": 1213
   },
   {
    "id": "deadliest_events",
@@ -140,7 +140,7 @@
    "title": "Climate driver indices",
    "description": "Monthly PDO (NOAA NCEI ERSSTv5), AMO (NOAA NCEI ERSSTv5 North Atlantic 0–60°N, linear trend removed over 1950–2026), IOD Dipole Mode Index from NOAA CPC (ERSSTv6, to Aug 2026, column dmi_cpc) and from PSL HadISST (to May 2026, column dmi), CPC tropical North Atlantic SST anomaly, and CPC NAO and PNA indices, from 1950. All read from the project data sheet.",
    "updated": "2026-10-13",
-   "bytes": 43978
+   "bytes": 43056
   },
   {
    "id": "earth_rotation",
@@ -148,7 +148,7 @@
    "title": "Chandler wobble, earthquakes and sunspots by year",
    "description": "Chandler and annual wobble amplitudes (mas) fitted to IERS polar motion in 6-year windows; M7+ mainshocks per year (USGS, Gardner-Knopoff declustered); annual mean sunspot number.",
    "updated": "2026-10-16",
-   "bytes": 1292
+   "bytes": 1232
   },
   {
    "id": "earthquakes",
@@ -165,15 +165,31 @@
    "title": "El Niño winters: PDO and Los Angeles rainfall",
    "description": "El Niño winters (DJF ONI >= +1.0) since 1951 with the Oct-Feb mean PDO (NOAA NCEI), DJF PNA (CPC) and Downtown Los Angeles water-year rainfall (NOAA/ACIS) as inches and % of the 1991-2020 normal.",
    "updated": "2026-10-17",
-   "bytes": 518
+   "bytes": 507
+  },
+  {
+   "id": "enso_plume",
+   "file": "enso_plume.csv",
+   "title": "ENSO forecast plume (IRI/CCSR)",
+   "description": "IRI/CCSR monthly multi-model Niño 3.4 plume: observed values, all-model, dynamical and statistical averages, model range and count, and one column per model, by 3-month season. Traditional Niño 3.4 anomaly, °C (OISST v2.1, 1991–2020 base) as plotted by IRI. Read from the geometry of IRI's published SVG figure (figure4) because the data tables are not public; the mean of the single models is checked against IRI's plotted average (±0.015 °C) before writing. Refreshed in the Friday run (tools/weekly/enso_plume.py); IRI issues about the 19th of each month.",
+   "updated": "2026-11-30",
+   "bytes": 1943
+  },
+  {
+   "id": "enso_probs",
+   "file": "enso_probs.csv",
+   "title": "ENSO category probabilities: CPC official and IRI objective",
+   "description": "Chance (%) of La Niña, Neutral and El Niño per 3-month target season from two sources, one row per source and season, keyed by target_start (first month) so products starting on different seasons align. CPC: official NOAA CPC consensus outlook from the numeric strength-probability table (RONI, ±0.5 °C categories; El Niño split into weak/moderate/strong/very strong at +0.5/+1.0/+1.5/+2.0 °C), issue date from the ENSO Diagnostic Discussion. IRI: objective model-based probabilities for traditional Niño 3.4 (OISST), read from IRI figure3 SVG. Seasonal probabilities, not monthly odds. Rows must sum to 100 ± 1–2.",
+   "updated": "2026-11-30",
+   "bytes": 1367
   },
   {
    "id": "enso_subsurface",
    "file": "enso_subsurface.csv",
    "title": "Equatorial Pacific subsurface heat",
    "description": "CPC upper-300 m equatorial temperature anomaly for 180°–100°W (°C vs 1981–2010, from 1979) and NOAA PMEL warm water volume anomaly (5°N–5°S, 120°E–80°W, ×10¹⁴ m³). Heat content is checked daily by the scripted refresh (tools/nightly); WWV is updated in the Friday review and may lag a month.",
-   "updated": "2026-11-29",
-   "bytes": 11222,
+   "updated": "2026-11-30",
+   "bytes": 11227,
    "data_through": "2026-10"
   },
   {
@@ -182,7 +198,7 @@
    "title": "ONI around large eruptions",
    "description": "Superposed-epoch composite of monthly ONI for 41 tropical (|lat| ≤ 25°) VEI 4+ eruptions, 1950–2024, with the 2.5–97.5 percentile range from 5,000 random-date composites. Computed by Claude in Python.",
    "updated": "2026-10-11",
-   "bytes": 1170
+   "bytes": 1120
   },
   {
    "id": "event_analyses",
@@ -190,7 +206,7 @@
    "title": "Why extreme events happened",
    "description": "One row per extreme event of 2026 (current October events and earlier major events): setup, trigger, amplifiers, climate signal and a confidence level. Compiled by Claude from World Weather Attribution studies, NWS/NHC coverage, Wikipedia event pages, news reports and Open-Meteo model data; full sources in the 'Extreme Weather 2026 — Why It Happened' report.",
    "updated": "2026-10-23",
-   "bytes": 10546
+   "bytes": 10520
   },
   {
    "id": "fires_global_grid",
@@ -213,9 +229,9 @@
    "id": "gdacs_current",
    "file": "gdacs_current.csv",
    "title": "GDACS current alerts",
-   "description": "GDACS events from the SEARCH lists of 23 Oct 2026: current floods, the 100 largest current wildfires, Orange/Red droughts updated this month, Orange/Red volcano alerts of the past three weeks and Orange/Red earthquakes. Tropical cyclones come from the separate cyclone dataset.",
-   "updated": "2026-10-23",
-   "bytes": 16079
+   "description": "GDACS events from the SEARCH lists of 30 Nov 2026: current floods, the 100 largest current wildfires, Orange/Red droughts updated this month, Orange/Red volcano alerts of the past three weeks and Orange/Red earthquakes (none on the list). Tropical cyclones come from the separate cyclone dataset.",
+   "updated": "2026-11-30",
+   "bytes": 16964
   },
   {
    "id": "impacts",
@@ -223,7 +239,7 @@
    "title": "Impact reports",
    "description": "Damage and casualty reports compiled by Claude from news agencies and civil-protection sources (AP, ANSA, ICIMOD, Weather Channel, The Watchers citing SINAPROC/COEN, Rio Times, CBS/AP). Counts are preliminary. 'footage' gives Claude's frame-by-frame verdict on related videos: ok = consistent, unknown = can't place, mismatch = clips from different events.",
    "updated": "2026-10-23",
-   "bytes": 5155
+   "bytes": 5147
   },
   {
    "id": "la_rain",
@@ -231,7 +247,7 @@
    "title": "Downtown LA rainfall by water year",
    "description": "RCC-ACIS threaded record 'Los Angeles Downtown Area' (CQTthr), October–September totals 1878–2025 (blank where months are missing), with DJF ONI and ENSO phase from 1951.",
    "updated": "2026-10-11",
-   "bytes": 2983
+   "bytes": 2833
   },
   {
    "id": "lag_correlations",
@@ -239,7 +255,7 @@
    "title": "Lagged monthly correlations",
    "description": "Correlation of monthly ONI with monthly M6+ mainshock counts and detrended eruption starts at lags of −24 to +24 months, 1950–2026, with an approximate 95% chance band (±2/√N). Computed by Claude in Python.",
    "updated": "2026-10-11",
-   "bytes": 1526
+   "bytes": 1476
   },
   {
    "id": "local_hilo",
@@ -299,7 +315,7 @@
    "file": "market_bear.csv",
    "title": "S&P 500 bear markets (monthly averages)",
    "description": "Declines of 20% or more in monthly-average prices, peak to trough. Monthly averages understate intramonth extremes.",
-   "updated": "2026-10-23",
+   "updated": "2026-11-30",
    "bytes": 363
   },
   {
@@ -307,7 +323,7 @@
    "file": "market_episodes.csv",
    "title": "Strongest market lead, episode by episode",
    "description": "Each window of the best-scoring planetary predictor, its mean forward 12-month real return, and the in-minus-out gap if that episode is dropped.",
-   "updated": "2026-10-23",
+   "updated": "2026-11-30",
    "bytes": 803
   },
   {
@@ -315,7 +331,7 @@
    "file": "market_monthly.csv",
    "title": "S&P 500 monthly with cyclic index",
    "description": "Shiller monthly-average S&P 500 (nominal; real where CPI is available, to Sep 2023), via datasets/s-and-p-500 on GitHub, with the cyclic index.",
-   "updated": "2026-10-23",
+   "updated": "2026-11-30",
    "bytes": 43717
   },
   {
@@ -323,7 +339,7 @@
    "file": "market_tests.csv",
    "title": "Planetary cycles vs forward 12-month real S&P returns",
    "description": "Correlation and in-window minus out-of-window differences, with circular-shift permutation p-values, Benjamini–Hochberg q and a split-half replication check.",
-   "updated": "2026-10-23",
+   "updated": "2026-11-30",
    "bytes": 798
   },
   {
@@ -331,7 +347,7 @@
    "file": "mjo_daily.csv",
    "title": "MJO real-time OMI",
    "description": "Last 150 days of NOAA PSL real-time OMI (CPC OLR). rmm1 = PC2, rmm2 = −PC1, so the phase plane matches the RMM convention; phase 1–8 from the angle. Refreshed daily by the nightly job; the newest days are provisional and PSL may revise them.",
-   "updated": "2026-11-29",
+   "updated": "2026-11-30",
    "bytes": 4836,
    "data_through": "2026-11-25"
   },
@@ -341,14 +357,14 @@
    "title": "M6+ mainshocks by Moon phase",
    "description": "Count of declustered M6+ mainshocks 1950-2026 in eight Moon-phase bins, with the even-spread expectation.",
    "updated": "2026-10-16",
-   "bytes": 208
+   "bytes": 199
   },
   {
    "id": "mundane_aspects",
    "file": "mundane_aspects.csv",
    "title": "Outer-planet cycles, 1900–2040",
    "description": "Exact conjunctions, squares, oppositions and trines between Jupiter, Saturn, Uranus, Neptune and Pluto, with retrograde passes numbered. PyEphem (VSOP87), geocentric, tropical zodiac, apparent positions of date.",
-   "updated": "2026-10-23",
+   "updated": "2026-11-30",
    "bytes": 78230
   },
   {
@@ -356,7 +372,7 @@
    "file": "mundane_cyclic_index.csv",
    "title": "Cyclic index (Barbault), monthly 1900–2040",
    "description": "Sum of the ten pairwise angular separations between Jupiter, Saturn, Uranus, Neptune and Pluto (0–1800°). Low values mean the outer planets are clustered.",
-   "updated": "2026-10-23",
+   "updated": "2026-11-30",
    "bytes": 25779
   },
   {
@@ -364,7 +380,7 @@
    "file": "mundane_eclipses.csv",
    "title": "Solar and lunar eclipses, 1990–2040",
    "description": "New and full moons close enough to a lunar node to produce an eclipse of any type (partial and penumbral included). Type detail (total, annular) is not computed. Validated against NASA dates for 2024–2027.",
-   "updated": "2026-10-23",
+   "updated": "2026-11-30",
    "bytes": 13008
   },
   {
@@ -372,7 +388,7 @@
    "file": "mundane_ingresses.csv",
    "title": "Outer-planet sign ingresses, 1900–2040",
    "description": "Every entry of Jupiter–Pluto into a zodiac sign, including retrograde re-entries. PyEphem.",
-   "updated": "2026-10-23",
+   "updated": "2026-11-30",
    "bytes": 18502
   },
   {
@@ -380,7 +396,7 @@
    "file": "mundane_seasonal.csv",
    "title": "Equinox and solstice ingress times, 1990–2040",
    "description": "UTC times of the Sun's entry into Aries, Cancer, Libra and Capricorn, used for mundane ingress charts. PyEphem.",
-   "updated": "2026-10-23",
+   "updated": "2026-11-30",
    "bytes": 5172
   },
   {
@@ -388,7 +404,7 @@
    "file": "mundane_stations.csv",
    "title": "Outer-planet stations, 1990–2040",
    "description": "Dates on which Jupiter–Pluto turn retrograde or direct. PyEphem.",
-   "updated": "2026-10-23",
+   "updated": "2026-11-30",
    "bytes": 25694
   },
   {
@@ -396,7 +412,7 @@
    "file": "mundane_world_events.csv",
    "title": "Reference world events, 1914–2023",
    "description": "Hand-picked geopolitical and economic turning points for orientation on the timeline. Not a test sample.",
-   "updated": "2026-10-23",
+   "updated": "2026-11-30",
    "bytes": 2009
   },
   {
@@ -404,7 +420,7 @@
    "file": "national_charts.csv",
    "title": "National charts: definitions",
    "description": "Founding moments, places and time-reliability ratings for the national charts (A documented, B well-attested, C disputed, X no time).",
-   "updated": "2026-10-23",
+   "updated": "2026-11-30",
    "bytes": 2745
   },
   {
@@ -412,7 +428,7 @@
    "file": "national_positions.csv",
    "title": "National charts: planet positions",
    "description": "Planet, node and (for A/B charts) angle positions for each national chart.",
-   "updated": "2026-10-23",
+   "updated": "2026-11-30",
    "bytes": 7972
   },
   {
@@ -420,7 +436,7 @@
    "file": "national_transits.csv",
    "title": "National charts: outer-planet transits, 2015–2035",
    "description": "Exact transits of Jupiter–Pluto (conjunction, square, opposition, trine) to national chart points. Moon and angles only for charts with a reliable time.",
-   "updated": "2026-10-23",
+   "updated": "2026-11-30",
    "bytes": 382530
   },
   {
@@ -429,7 +445,7 @@
    "title": "Niño 3.4 index since 1870 (HadISST)",
    "description": "Monthly Niño 3.4 (5°N–5°S, 170°W–120°W) sea-surface temperature anomaly, °C vs 1981–2010, from HadISST via NOAA PSL (https://psl.noaa.gov/data/timeseries/month/data/nino34.long.anom.data), January 1870 to July 2026, read 17 Oct 2026. Missing values (-99.99) dropped. Used for the 'El Niño through history' chart.",
    "updated": "2026-10-17",
-   "bytes": 27423
+   "bytes": 25543
   },
   {
    "id": "nino_hadisst",
@@ -437,7 +453,7 @@
    "title": "HadISST1.1 Nino 1+2, 3, 3.4 and 4 monthly anomalies, 1870 to 1947",
    "description": "Monthly sea-surface temperature anomalies (degC, from the 1981-2010 mean) for the four Nino boxes from the Met Office Hadley Centre HadISST1.1, as published by NOAA PSL (files nino12, nino3, nino34 and nino4 .long.anom.data, https://psl.noaa.gov/data/timeseries/month/, retrieved 31 Oct 2026). Only January 1870 to December 1947 is kept here: it is the part before the NOAA ERSST v6 file (nino_psl_ersst6) starts, shown as a separate line and never joined to it. Missing code -99.99 would be an empty cell (none in this period). Licence: HadISST1 is Crown copyright, provided under an Open Government Licence (https://www.nationalarchives.gov.uk/doc/open-government-licence/version/2/); HadISST data were obtained from https://www.metoffice.gov.uk/hadobs/hadisst/ and are © British Crown Copyright, Met Office, provided under an Open Government Licence. Cite Rayner et al. 2003, J. Geophys. Res. 108(D14), 4407, doi:10.1029/2002JD002670. Fixed history; not part of the nightly job.",
    "updated": "2026-10-31",
-   "bytes": 29595
+   "bytes": 28658
   },
   {
    "id": "nino_psl_ersst6",
@@ -445,7 +461,15 @@
    "title": "NOAA ERSST v6 Nino 1+2, 3, 3.4 and 4 monthly anomalies via NOAA PSL, 1948 to now",
    "description": "Monthly sea-surface temperature anomalies (degC, from the 1981-2010 mean) from NOAA ERSST v6, as published by the NOAA Physical Sciences Laboratory (files nina1, nina3, nina34 and nina4 .anom.data, https://psl.noaa.gov/data/correlation/, retrieved 31 Oct 2026). Boxes: Nino 1+2 0-10S 90-80W, Nino 3 5N-5S 150-90W, Nino 3.4 5N-5S 170-120W, Nino 4 5N-5S 160E-150W. January 1948 to September 2026; the PSL missing code -99.99 is an empty cell (unavailable, never zero): October to December 2026 are empty on the retrieval date. 2026 values are preliminary. Public domain NOAA data; cite Huang et al. 2025, J. Climate 38, 1105-1121 (doi:10.1175/JCLI-D-23-0707.1) and 1123-1136 (doi:10.1175/JCLI-D-24-0185.1). Not the same series as the CPC ERSSTv6 Nino 3.4 column in sst_monthly (different base period). Replaced whole by hand once a month; not part of the nightly job.",
    "updated": "2026-10-31",
-   "bytes": 29680
+   "bytes": 28731
+  },
+  {
+   "id": "nmme_nino34_rebaselined",
+   "file": "nmme_nino34_rebaselined.csv",
+   "title": "CPC NMME Niño 3.4 forecast by model, posted and re-baselined to 1993-2010",
+   "description": "Niño 3.4 (5°S–5°N, 170°W–120°W, area-weighted) SST anomaly forecast, °C, for OND, NDJ and DJF, issued 2026-10-08 by CPC (NMME): the posted anomaly of each model (relative to that model's own hindcast climatology; periods differ), the change, and the anomaly re-baselined to 1993-2010 with per-member hindcasts from forecast.ccsr.columbia.edu, plus the equal-weight mean of six models. Re-baselining is this site's calculation; model forecasts, not observations.",
+   "updated": "2026-10-24",
+   "bytes": 1018
   },
   {
    "id": "oni",
@@ -471,7 +495,7 @@
    "title": "Ozone hole by year",
    "description": "NASA Ozone Watch annual mean ozone hole area (7 Sep–13 Oct) and minimum ozone, 1979–2025, plus Claude's 2026 mean for 7 Sep–8 Oct.",
    "updated": "2026-10-11",
-   "bytes": 913
+   "bytes": 865
   },
   {
    "id": "paleo_cenogrid",
@@ -479,7 +503,7 @@
    "title": "Deep-ocean climate, 66 million years (CENOGRID)",
    "description": "Westerhold et al. (2020, Science, DOI 10.1126/science.aba6853): astronomically tuned benthic foraminiferal δ18O and δ13C, ‰ VPDB; medians of 50,000-year bins of 24,321 published points (n = points per bin). NOAA directory https://www.ncei.noaa.gov/pub/data/paleo/contributions_by_author/westerhold2020/.",
    "updated": "2026-10-17",
-   "bytes": 27862
+   "bytes": 26520
   },
   {
    "id": "paleo_ch4_800k",
@@ -487,7 +511,7 @@
    "title": "Atmospheric methane, 800,000 years (EPICA Dome C)",
    "description": "Loulergue et al. (2008, Nature, DOI 10.1038/nature06950), EDC3 gas age; ppb, means of 1,000-year bins (n = measurements per bin; 1σ analytical uncertainty about 10 ppb). Bins with no sample are absent. The five samples younger than 0.2 ka (after 1750 CE, up to 907 ppb) are excluded, so the first bin covers 0.2–1 ka. NOAA file https://www.ncei.noaa.gov/pub/data/paleo/icecore/antarctica/epica_domec/edc-ch4-2008.txt, read 17 Oct 2026.",
    "updated": "2026-10-17",
-   "bytes": 9769
+   "bytes": 9011
   },
   {
    "id": "paleo_co2_800k",
@@ -495,7 +519,7 @@
    "title": "Atmospheric CO2, 800,000 years (Antarctic ice-core composite)",
    "description": "Bereiter et al. (2015, GRL, DOI 10.1002/2014GL061957) revised composite, AICC2012 gas age; ppm, all published points. NOAA file https://www.ncei.noaa.gov/pub/data/paleo/icecore/antarctica/antarctica2015co2composite.txt; copy verified against NOAA 17 Oct 2026. Ages in kyr BP (before 1950); the youngest points reach the 1990s firn record. The Climate tab plots only points older than 0.2 ka (before 1750 CE); the file keeps all published points.",
    "updated": "2026-10-17",
-   "bytes": 27261
+   "bytes": 25359
   },
   {
    "id": "paleo_epica_temp",
@@ -503,7 +527,7 @@
    "title": "Antarctic temperature, 800,000 years (EPICA Dome C)",
    "description": "Jouzel et al. (2007, Science, DOI 10.1126/science.1141038), EDC3 age scale: temperature estimated from deuterium, °C difference from the average of the last 1000 years. Means of 500-year bins (n = samples per bin). NOAA file https://www.ncei.noaa.gov/pub/data/paleo/icecore/antarctica/epica_domec/edc3deuttemp2007.txt; local copy verified against NOAA 17 Oct 2026.",
    "updated": "2026-10-17",
-   "bytes": 23542
+   "bytes": 22063
   },
   {
    "id": "paleo_gts_epochs",
@@ -511,7 +535,7 @@
    "title": "Geologic epochs, last 66 million years",
    "description": "Epoch boundaries (Ma) and standard colours from the Geologic Time Scale table distributed with Pyleoclim (GTS_updated.csv), used to shade the 66-million-year chart.",
    "updated": "2026-10-17",
-   "bytes": 353
+   "bytes": 344
   },
   {
    "id": "paleo_lr04",
@@ -519,7 +543,7 @@
    "title": "Benthic δ18O stack, 5.3 million years (LR04)",
    "description": "Lisiecki & Raymo (2005, Paleoceanography, DOI 10.1029/2004PA001071; NOAA DOI 10.25921/k88j-0106): stack of 57 benthic records, ‰, with standard error; 1-kyr steps to 600 ka, 2 kyr to 1,500 ka, 2.5 kyr to 3,000 ka, then 5 kyr. Higher δ18O = more land ice and colder deep ocean.",
    "updated": "2026-10-17",
-   "bytes": 33238
+   "bytes": 31122
   },
   {
    "id": "paleo_monsoon_cheng2016",
@@ -527,7 +551,7 @@
    "title": "East Asian monsoon, 640,000 years (Chinese cave composite)",
    "description": "Cheng et al. (2016, Nature, DOI 10.1038/nature18591; NOAA DOI 10.25921/xv05-8s73): composite speleothem δ18O, ‰ VPDB, U–Th dated; means of 1,000-year bins (n = samples). Lower values indicate a stronger summer monsoon. NOAA file https://www.ncei.noaa.gov/pub/data/paleo/speleothem/asia/china/cheng2016composite.txt, read 17 Oct 2026.",
    "updated": "2026-10-17",
-   "bytes": 9922
+   "bytes": 9281
   },
   {
    "id": "paleo_pages2k",
@@ -535,7 +559,7 @@
    "title": "Global mean surface temperature, 1–2000 CE (PAGES 2k 2019)",
    "description": "PAGES 2k Consortium (Neukom et al. 2019, Nature Geoscience, DOI 10.1038/s41561-019-0400-0): median and 2.5th/97.5th percentiles of the full 7-method ensemble, annual, plus the published 31-year Butterworth-filtered values; °C vs 1961–1990, April–March annual mean. NOAA file https://www.ncei.noaa.gov/pub/data/paleo/pages2k/neukom2019temp/recons/Full_ensemble_median_and_95pct_range.txt, read 17 Oct 2026. Instrumental-target column omitted.",
    "updated": "2026-10-17",
-   "bytes": 91994
+   "bytes": 89993
   },
   {
    "id": "paleo_sealevel_800k",
@@ -543,7 +567,7 @@
    "title": "Global sea level, 800,000 years (sea-level stack)",
    "description": "Spratt & Lisiecki (2016, Climate of the Past, DOI 10.5194/cp-12-1079-2016): scaled first principal component of five reconstructions (0–798 ka, 'long PC1'), metres relative to present, with 95% confidence bounds; 1,000-year steps on the LR04 age model. NOAA file https://www.ncei.noaa.gov/pub/data/paleo/contributions_by_author/spratt2016/spratt2016.txt, read 17 Oct 2026.",
    "updated": "2026-10-17",
-   "bytes": 20245
+   "bytes": 19445
   },
   {
    "id": "paleo_studies",
@@ -551,7 +575,7 @@
    "title": "Paleoclimate study evidence cards",
    "description": "Structured evidence cards (question, location, period, dating, measured variable, inferred condition, resolution, finding, uncertainty, DOI and data links) for the studies on the Climate tab.",
    "updated": "2026-10-17",
-   "bytes": 8686
+   "bytes": 8589
   },
   {
    "id": "paleo_temp12k",
@@ -567,7 +591,7 @@
    "title": "Rates by ENSO phase",
    "description": "Mean monthly M6+ mainshocks and eruption starts in El Niño (ONI ≥ 0.5), neutral and La Niña (ONI ≤ −0.5) months, 1950–2026. Computed by Claude in Python.",
    "updated": "2026-10-11",
-   "bytes": 118
+   "bytes": 114
   },
   {
    "id": "planet_monthly",
@@ -583,24 +607,24 @@
    "file": "polar_motion.csv",
    "title": "Polar motion, monthly since 1990",
    "description": "IERS EOP 14 C04 (to Dec 2025) and finals2000A daily (Jan 2026 onward, with forecasts: forecast = 1 if any day of the month is a prediction) pole coordinates x and y in arcseconds, monthly means.",
-   "updated": "2026-10-23",
-   "bytes": 10973
+   "updated": "2026-11-30",
+   "bytes": 10993
   },
   {
    "id": "polar_stations",
    "file": "polar_stations.csv",
    "title": "Polar temperatures now",
    "description": "Open-Meteo model analysis at nine Arctic and Antarctic points (current temperature, wind, today's mean) with the 1991–2020 ERA5 mean of the same calendar week (±3 days) from the Open-Meteo archive API, read 23 Oct 2026 18:45 UTC.",
-   "updated": "2026-10-23",
-   "bytes": 808
+   "updated": "2026-11-30",
+   "bytes": 792
   },
   {
    "id": "poles_daily",
    "file": "poles_daily.csv",
    "title": "Polar daily: AO, polar vortex wind, Greenland temperatures",
    "description": "CPC daily AO; zonal-mean zonal wind at 60N 10 hPa from GFS (8 longitudes, Open-Meteo; u60 = analysis, u60_fc = forecast); daily max 2 m temperature at five Greenland ice-sheet points (Open-Meteo). From 23 Sep 2026 the south-dome, east and northwest Greenland series use 60.98°N 44.03°W, 72.93°N 28.06°W and 77.01°N 60.95°W (closest matches to the earlier, unrecorded points: mean differences 1.2, 2.2 and 0.7 °C); Summit (72.58°N 38.46°W) and Kangerlussuaq (67.0°N 47.0°W) are unchanged.",
-   "updated": "2026-10-23",
-   "bytes": 5370
+   "updated": "2026-11-30",
+   "bytes": 6865
   },
   {
    "id": "quake_tests",
@@ -608,7 +632,7 @@
    "title": "Earthquake trigger tests",
    "description": "Moon-phase (Rayleigh test on doubled phase, plus share within 2 days of new/full moon) and yearly Chandler-wobble and sunspot correlations against declustered M6+/M7+/M8+ mainshocks, 1950-2026.",
    "updated": "2026-10-16",
-   "bytes": 584
+   "bytes": 578
   },
   {
    "id": "reports",
@@ -616,7 +640,7 @@
    "title": "Research papers and reports",
    "description": "Index of WeatherWatch research papers and reports (ENSO papers, 2026 storm papers, climate reports), with page links and PDF copies where available.",
    "updated": "2026-10-24",
-   "bytes": 1746
+   "bytes": 1906
   },
   {
    "id": "ridge_watch",
@@ -632,7 +656,7 @@
    "title": "Sea ice yearly extremes",
    "description": "Arctic annual minimum and Antarctic annual maximum of the 5-day mean NSIDC extent, 1979–2026 (2026 Antarctic maximum is season to date).",
    "updated": "2026-10-11",
-   "bytes": 2096
+   "bytes": 2047
   },
   {
    "id": "seaice_clim",
@@ -648,7 +672,23 @@
    "title": "Global mean sea level",
    "description": "NOAA Laboratory for Satellite Altimetry GMSL (annual signals removed), monthly means of the latest mission, mm.",
    "updated": "2026-10-16",
-   "bytes": 5420
+   "bytes": 5032
+  },
+  {
+   "id": "sky_cluster_periods",
+   "file": "sky_cluster_periods.csv",
+   "title": "Past sky clusters like November 2026: Earth activity by period",
+   "description": "Each 1973–2026 period with ≥4 grouped planets, a supermoon (≤362,000 km) and a Mars–Jupiter conjunction within 30 days, plus August 2024: counts in the ±3 d window vs all same-length windows 1973–2025 (mean, 95% range, percentile) and the same calendar window in other years.",
+   "updated": "2026-11-06",
+   "bytes": 5839
+  },
+  {
+   "id": "sky_cluster_tests",
+   "file": "sky_cluster_tests.csv",
+   "title": "Planet groupings, supermoons and Mars–Jupiter conjunctions vs earthquakes and eruptions, 1973–2026",
+   "description": "USGS M6+ events (all and Gardner–Knopoff mainshocks, M7+ mainshocks) to 6 Nov 2026 and Smithsonian GVP eruption onsets 1973–2025 within ±3 d (primary), ±1 and ±7 d (sensitivity) of each feature. Expected from 5,000 circular shifts; Benjamini–Hochberg q over the 16 primary tests.",
+   "updated": "2026-11-06",
+   "bytes": 5464
   },
   {
    "id": "sky_cycles",
@@ -656,7 +696,7 @@
    "title": "Outer-planet cycles and ENSO",
    "description": "Monthly (15th) geocentric angular separation in degrees of Jupiter–Saturn, Saturn–Neptune and Saturn–Uranus (0 = conjunction, 180 = opposition), cosine of the mean lunar node longitude (18.6-year cycle) and the ONI, 1950–2026. Computed by Claude with PyEphem.",
    "updated": "2026-10-13",
-   "bytes": 34155
+   "bytes": 33230
   },
   {
    "id": "sky_events",
@@ -664,15 +704,47 @@
    "title": "Outer-planet ingresses and aspects, 2025–2032",
    "description": "Dates when Jupiter, Saturn, Uranus, Neptune and Pluto change zodiac sign (tropical) and dates of exact conjunctions, squares, trines and oppositions between them, from a daily PyEphem scan. Computed by Claude.",
    "updated": "2026-10-13",
-   "bytes": 2658
+   "bytes": 2600
+  },
+  {
+   "id": "sky_nov2026_calendar",
+   "file": "sky_nov2026_calendar.csv",
+   "title": "Sky calendar, November 2026",
+   "description": "Lunations, lunar perigee and apogee, planetary conjunctions, stations, Uranus opposition and the Sun’s ingress into Sagittarius in November 2026, with UTC and Pacific Standard Time, computed with PyEphem (VSOP87, ELP). Geocentric ecliptic longitude, tropical zodiac.",
+   "updated": "2026-11-06",
+   "bytes": 1513
+  },
+  {
+   "id": "sky_nov2026_claims",
+   "file": "sky_nov2026_claims.csv",
+   "title": "November 2026 sky claims checked",
+   "description": "Astronomical and seismological claims made in public forecasts for November 2026, checked against the PyEphem ephemeris and the earthquake tests on this tab.",
+   "updated": "2026-11-06",
+   "bytes": 2707
+  },
+  {
+   "id": "sky_nov2026_observed",
+   "file": "sky_nov2026_observed.csv",
+   "title": "M6+ earthquakes in November 2026 so far",
+   "description": "USGS ComCat M6+ events from 1 November 2026 to the data cutoff, marked mainshock or aftershock (Gardner–Knopoff).",
+   "updated": "2026-11-06",
+   "bytes": 148
+  },
+  {
+   "id": "sky_nov2026_tests",
+   "file": "sky_nov2026_tests.csv",
+   "title": "Moon phases and Mars–Jupiter conjunctions vs earthquakes, 1965–2016",
+   "description": "Declustered USGS M6+, M7+ and M7.5+ mainshocks (Gardner–Knopoff) within ±1 or ±3 days of full Moons, new or full Moons and supermoons (syzygy within 362,000 km), and within ±7 or ±15 days of Mars–Jupiter conjunctions. Expected counts from 5,000 circular time shifts; Benjamini–Hochberg q across the 24 tests.",
+   "updated": "2026-11-06",
+   "bytes": 2471
   },
   {
    "id": "sky_now",
    "file": "sky_now.csv",
    "title": "Planet positions now",
-   "description": "Geocentric ecliptic longitude, zodiac sign and degree (tropical zodiac) of the Sun, Moon and planets, plus the mean lunar node, for 6 Nov 2026 12:00 UTC, computed with PyEphem (VSOP87). Retrograde = longitude decreasing day to day.",
-   "updated": "2026-11-06",
-   "bytes": 406
+   "description": "Geocentric ecliptic longitude, zodiac sign and degree (tropical zodiac) of the Sun, Moon and planets, plus the mean lunar node, for 30 Nov 2026 12:00 UTC, computed with PyEphem (VSOP87). Retrograde = longitude decreasing day to day.",
+   "updated": "2026-11-30",
+   "bytes": 399
   },
   {
    "id": "sky_tests",
@@ -680,7 +752,7 @@
    "title": "Planet cycles vs climate indices: test results",
    "description": "Top 15 of 192 correlation tests (24 planetary predictors × 8 monthly indices: ONI, PDO, AMO, NAO, PNA, AO, AAO, detrended global temperature; 1950–2026). p-value from 2,000 phase-randomised surrogates of each index; q = Benjamini–Hochberg false-discovery rate; r for each half of the record as a replication check. Computed by Claude.",
    "updated": "2026-10-13",
-   "bytes": 1288
+   "bytes": 1272
   },
   {
    "id": "soi_cru",
@@ -688,7 +760,7 @@
    "title": "CRU Southern Oscillation Index, 1866 to now (Ropelewski-Jones 1987 method)",
    "description": "Monthly Southern Oscillation Index from the Climatic Research Unit, University of East Anglia (file soi_3dp.dat, https://crudata.uea.ac.uk/cru/data/soi/, retrieved 31 Oct 2026). Method: Ropelewski and Jones (1987), the normalised Tahiti minus Darwin pressure difference with a second normalisation; this is NOT the Troup SOI of the Australian Bureau of Meteorology. Values are in the standardised units CRU publishes (3 decimals), not multiplied by 10, and are a separate series from the CPC SOI in atmosphere_monthly. Starts January 1866. The CRU missing-value code -99.990 is stored as an empty cell (unavailable, never zero); September 2026 onward is empty on the retrieval date. CRU notes that recent values may change a few months later. Licence: CRU data are published under the Open Database License (ODbL 1.0), contents under the Database Contents License (DbCL 1.0): attribution to 'Climatic Research Unit, University of East Anglia' and share-alike apply to this file and to databases derived from it. Updated by hand; not part of the nightly job.",
    "updated": "2026-10-31",
-   "bytes": 29961
+   "bytes": 28028
   },
   {
    "id": "space_daily",
@@ -738,17 +810,17 @@
    "id": "tc_tracks",
    "file": "tc_tracks.csv",
    "title": "Cyclone tracks",
-   "description": "Track segments with category (TD/TS/HU) from GDACS geometry (NOAA and JTWC data), chained in time order and split into past and forecast at the latest position; forecasts of ended storms are dropped. Read 23 Oct 2026.",
-   "updated": "2026-10-23",
-   "bytes": 5256
+   "description": "Track segments with category (TD/TS/HU) from GDACS geometry (NOAA and JTWC data), chained in time order and split into past and forecast at the latest position; forecasts of ended storms are dropped. Read 30 Nov 2026.",
+   "updated": "2026-11-30",
+   "bytes": 992
   },
   {
    "id": "tropical_cyclones",
    "file": "tropical_cyclones.csv",
    "title": "Active tropical cyclones",
-   "description": "Storms active on 23 Oct 2026 or ended within the past week: NHC CurrentStorms.json for the Atlantic and eastern Pacific, GDACS (JTWC and NOAA data) for the rest and for last positions of ended storms. Peak wind = CSU real-time best-track maximum (or the current NHC intensity if higher). Read 23 Oct 2026 about 18:45 UTC.",
-   "updated": "2026-10-23",
-   "bytes": 762
+   "description": "Storms active on 30 Nov 2026 or ended within the past week (by date, since 23 Nov): NHC CurrentStorms.json for the Atlantic and eastern Pacific (no active storms), GDACS (JTWC, NOAA and RSMC data) for the rest and for last positions of ended storms; unnamed depressions are left out. Peak wind = CSU real-time best-track maximum. Read 30 Nov 2026 about 05:30 UTC.",
+   "updated": "2026-11-30",
+   "bytes": 218
   },
   {
    "id": "volcano_alerts_us",
@@ -762,9 +834,9 @@
    "id": "volcanoes_weekly",
    "file": "volcanoes_weekly.csv",
    "title": "Weekly volcanic activity",
-   "description": "Smithsonian/USGS Weekly Volcanic Activity Report for 15–21 October 2026 (published Thursday 22 October; page saved by Kate and read on 23 Oct), with coordinates from the GVP volcano list; summaries condensed from the report text. 27 volcanoes: 3 new eruptive activity, 23 continuing, 1 other observation (St. Helens resuspended ash).",
-   "updated": "2026-10-23",
-   "bytes": 6091
+   "description": "Smithsonian/USGS Weekly Volcanic Activity Report for 12–18 November 2026 (the newest report archived by the Thursday fetch on 20 Nov; no newer report in the 26 Nov archive), with coordinates from the report. Summaries condensed from the report text. 24 volcanoes: 1 new unrest, 4 new eruptive activity, 18 continuing, 1 other observations.",
+   "updated": "2026-11-30",
+   "bytes": 5628
   },
   {
    "id": "world_land",
@@ -773,78 +845,6 @@
    "description": "Natural Earth 1:110m land polygons (world-atlas 2.0.2), coordinates rounded to 0.1 degree. Map background only.",
    "updated": "2026-10-11",
    "bytes": 58633
-  },
-  {
-   "id": "enso_plume",
-   "file": "enso_plume.csv",
-   "title": "ENSO forecast plume (IRI/CCSR)",
-   "description": "IRI/CCSR monthly multi-model Niño 3.4 plume: observed values, all-model, dynamical and statistical averages, model range and count, and one column per model, by 3-month season. Traditional Niño 3.4 anomaly, °C (OISST v2.1, 1991–2020 base) as plotted by IRI. Read from the geometry of IRI's published SVG figure (figure4) because the data tables are not public; the mean of the single models is checked against IRI's plotted average (±0.015 °C) before writing. Refreshed in the Friday run (tools/weekly/enso_plume.py); IRI issues about the 19th of each month.",
-   "updated": "2026-10-23",
-   "bytes": 1993
-  },
-  {
-   "id": "enso_probs",
-   "file": "enso_probs.csv",
-   "title": "ENSO category probabilities: CPC official and IRI objective",
-   "description": "Chance (%) of La Niña, Neutral and El Niño per 3-month target season from two sources, one row per source and season, keyed by target_start (first month) so products starting on different seasons align. CPC: official NOAA CPC consensus outlook from the numeric strength-probability table (RONI, ±0.5 °C categories; El Niño split into weak/moderate/strong/very strong at +0.5/+1.0/+1.5/+2.0 °C), issue date from the ENSO Diagnostic Discussion. IRI: objective model-based probabilities for traditional Niño 3.4 (OISST), read from IRI figure3 SVG. Seasonal probabilities, not monthly odds. Rows must sum to 100 ± 1–2.",
-   "updated": "2026-10-23",
-   "bytes": 1368
-  },
-  {
-   "id": "nmme_nino34_rebaselined",
-   "file": "nmme_nino34_rebaselined.csv",
-   "title": "CPC NMME Niño 3.4 forecast by model, posted and re-baselined to 1993-2010",
-   "description": "Niño 3.4 (5°S–5°N, 170°W–120°W, area-weighted) SST anomaly forecast, °C, for OND, NDJ and DJF, issued 2026-10-08 by CPC (NMME): the posted anomaly of each model (relative to that model's own hindcast climatology; periods differ), the change, and the anomaly re-baselined to 1993-2010 with per-member hindcasts from forecast.ccsr.columbia.edu, plus the equal-weight mean of six models. Re-baselining is this site's calculation; model forecasts, not observations.",
-   "updated": "2026-10-24",
-   "bytes": 1040
-  },
-  {
-   "id": "sky_nov2026_calendar",
-   "file": "sky_nov2026_calendar.csv",
-   "title": "Sky calendar, November 2026",
-   "description": "Lunations, lunar perigee and apogee, planetary conjunctions, stations, Uranus opposition and the Sun’s ingress into Sagittarius in November 2026, with UTC and Pacific Standard Time, computed with PyEphem (VSOP87, ELP). Geocentric ecliptic longitude, tropical zodiac.",
-   "updated": "2026-11-06",
-   "bytes": 1513
-  },
-  {
-   "id": "sky_nov2026_claims",
-   "file": "sky_nov2026_claims.csv",
-   "title": "November 2026 sky claims checked",
-   "description": "Astronomical and seismological claims made in public forecasts for November 2026, checked against the PyEphem ephemeris and the earthquake tests on this tab.",
-   "updated": "2026-11-06",
-   "bytes": 2711
-  },
-  {
-   "id": "sky_nov2026_tests",
-   "file": "sky_nov2026_tests.csv",
-   "title": "Moon phases and Mars–Jupiter conjunctions vs earthquakes, 1965–2016",
-   "description": "Declustered USGS M6+, M7+ and M7.5+ mainshocks (Gardner–Knopoff) within ±1 or ±3 days of full Moons, new or full Moons and supermoons (syzygy within 362,000 km), and within ±7 or ±15 days of Mars–Jupiter conjunctions. Expected counts from 5,000 circular time shifts; Benjamini–Hochberg q across the 24 tests.",
-   "updated": "2026-11-06",
-   "bytes": 2471
-  },
-  {
-   "id": "sky_cluster_tests",
-   "file": "sky_cluster_tests.csv",
-   "title": "Planet groupings, supermoons and Mars–Jupiter conjunctions vs earthquakes and eruptions, 1973–2026",
-   "description": "USGS M6+ events (all and Gardner–Knopoff mainshocks, M7+ mainshocks) to 6 Nov 2026 and Smithsonian GVP eruption onsets 1973–2025 within ±3 d (primary), ±1 and ±7 d (sensitivity) of each feature. Expected from 5,000 circular shifts; Benjamini–Hochberg q over the 16 primary tests.",
-   "updated": "2026-11-06",
-   "bytes": 5464
-  },
-  {
-   "id": "sky_cluster_periods",
-   "file": "sky_cluster_periods.csv",
-   "title": "Past sky clusters like November 2026: Earth activity by period",
-   "description": "Each 1973–2026 period with ≥4 grouped planets, a supermoon (≤362,000 km) and a Mars–Jupiter conjunction within 30 days, plus August 2024: counts in the ±3 d window vs all same-length windows 1973–2025 (mean, 95% range, percentile) and the same calendar window in other years.",
-   "updated": "2026-11-06",
-   "bytes": 5839
-  },
-  {
-   "id": "sky_nov2026_observed",
-   "file": "sky_nov2026_observed.csv",
-   "title": "M6+ earthquakes in November 2026 so far",
-   "description": "USGS ComCat M6+ events from 1 November 2026 to the data cutoff, marked mainshock or aftershock (Gardner–Knopoff).",
-   "updated": "2026-11-06",
-   "bytes": 148
   }
  ],
  "refreshed_iso": "2026-11-29"

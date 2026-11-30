@@ -101,7 +101,7 @@ if want('poles_daily'):
         for t, s, di in zip(h['time'], h['wind_speed_10hPa'], h['wind_direction_10hPa']):
             if s is not None and di is not None: U.setdefault(t[:10], []).append(-s / 3.6 * math.sin(math.radians(di)))
     new_u = {d: sum(v) / len(v) for d, v in U.items() if len(v) >= 8 * 20}
-    overlap('u60 (old analysis)', [(f'{new_u[d]:.1f}', rows[d]['u60']) for d in new_u if d in rows])
+    overlap('u60 (old analysis)', [(f'{new_u[d]:.1f}', rows[d]['u60']) for d in new_u if d in rows and rows[d].get('u60')])
     for d, v in new_u.items():
         r = rows.setdefault(d, {'date': d})
         if d < TODAY_UTC: r['u60'], r['u60_fc'] = f'{v:.1f}', ''
@@ -111,7 +111,7 @@ if want('poles_daily'):
         dd = j(f'om_gl_{key}.json')['daily'] if not key.startswith('grid:') else None
         if dd is None:
             tag, idx = key.split(':')[1], int(key.split(':')[2]); dd = j(f'om_glgrid_{tag}.json')[idx]['daily']
-        overlap(col, [(fmt(v), rows[d][col]) for d, v in zip(dd['time'], dd['temperature_2m_max']) if d in rows and d < '2026-10-15'])
+        overlap(col, [(fmt(v), rows[d].get(col, '')) for d, v in zip(dd['time'], dd['temperature_2m_max']) if d in rows and d < '2026-10-15'])
         for d, v in zip(dd['time'], dd['temperature_2m_max']):
             if v is not None: rows.setdefault(d, {'date': d})[col] = fmt(v)
     out = [rows[d] for d in sorted(rows)]
@@ -150,10 +150,10 @@ if want('ridge_watch'):
             for y in range(2021, 2026):
                 c = dd.replace(year=y)
                 vals += [hist[(c + dt.timedelta(o)).isoformat()] for o in range(-7, 8) if (c + dt.timedelta(o)).isoformat() in hist]
-            return sum(vals) / len(vals)
-        overlap(f'{k} normal (old z-anom)', [(f'{normal(d):.0f}', float(rows[d][f'{k}_z']) - float(rows[d][f'{k}_anom'])) for d in cur if d in rows and rows[d].get(f'{k}_z')])
+            return sum(vals) / len(vals) if len(vals) >= 60 else None  # full window is 75 days; partial windows bias the normal
+        overlap(f'{k} normal (old z-anom)', [(f'{normal(d):.0f}', float(rows[d][f'{k}_z']) - float(rows[d][f'{k}_anom'])) for d in cur if d in rows and rows[d].get(f'{k}_z') and rows[d].get(f'{k}_anom') and normal(d) is not None])
         for d, z in cur.items():
-            r = rows.setdefault(d, {'date': d}); r[f'{k}_z'] = f'{z:.0f}'; r[f'{k}_anom'] = f'{z - normal(d):.0f}'
+            r = rows.setdefault(d, {'date': d}); r[f'{k}_z'] = f'{z:.0f}'; nd = normal(d); r[f'{k}_anom'] = f'{z - nd:.0f}' if nd is not None else ''
     for d, r in rows.items(): r['kind'] = 'observed' if d < TODAY_UTC else 'forecast'
     keep = sorted(rows)[-30:]
     wcsv('ridge_watch.csv', hdr, [rows[d] for d in keep], 'date')

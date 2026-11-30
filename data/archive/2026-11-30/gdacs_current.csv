@@ -1,0 +1,114 @@
+id,type,name,country,alert,start,latest,detail,lat,lon
+FL-1104216,Flood,Flood in Brazil,Brazil,Green,2026-10-01,2026-11-29,,-19.888,-43.825
+FL-1104290,Flood,Flood in United States,United States,Green,2026-11-17,2026-11-28,,44.917,-124.017
+FL-1104305,Flood,Flood in Argentina,Argentina,Green,2026-11-26,2026-11-28,,-30.705,-69.199
+FL-1104285,Flood,Flood in Croatia,Croatia,Green,2026-11-12,2026-11-27,,45.193,13.915
+FL-1104303,Flood,Flood in Bolivia,Bolivia,Green,2026-11-25,2026-11-27,,-17.401,-66.168
+FL-1104304,Flood,Flood in Slovenia,Slovenia,Green,2026-11-25,2026-11-27,,45.526,13.573
+FL-1104220,Flood,Flood in Italy,Italy,Green,2026-10-07,2026-11-27,,41.493,14.591
+FL-1104253,Flood,Flood in Indonesia,Indonesia,Green,2026-10-24,2026-11-27,,4.369,97.025
+FL-1104259,Flood,Flood in Peru,Peru,Green,2026-10-26,2026-11-27,,-3.571,-80.460
+DR-1023877,Drought,"Drought in Aruba, , Brazil, Colombia, Costa Rica, , French Guiana, Guyana, Panama, Suriname, Venezuela","Aruba, , Brazil, Colombia, Costa Rica, , French Guiana, Guyana, Panama, Suriname, Venezuela",Orange,2022-09-21,2026-11-28,Medium impact for agricultural drought in 1683760 km2,7.036,-66.243
+DR-1018332,Drought,"Drought in Albania, Austria, Bosnia  and  Herzegovina, Belgium, Bulgaria, Belarus, Switzerland, Czech Republic, Germany, Denmark, Spain, France, Croatia, Hungary, Ireland, Italy, Liechtenstein, Luxembourg, Montenegro, Poland, Romania, Serbia, Sweden, Slovenia, Slovakia, Ukraine, ","Albania, Austria, Bosnia & Herzegovina, Belgium, Bulgaria, Belarus, Switzerland, Czech Republic, Germany, Denmark, Spain, France, Croatia, Hungary, Ireland, Italy, Liechtenstein, Luxembourg, Montenegro, Poland, Romania, Serbia, Sweden, Slovenia, Slovakia, Ukraine, ",Orange,2025-12-21,2026-11-25,Medium impact for agricultural drought in 1121702 km2,47.431,14.216
+DR-1027449,Drought,"Drought in Belize, Costa Rica, Cuba, Dominican Republic, Guatemala, Honduras, Mexico, Nicaragua, El Salvador, United States","Belize, Costa Rica, Cuba, Dominican Republic, Guatemala, Honduras, Mexico, Nicaragua, El Salvador, United States",Orange,2026-04-21,2026-11-25,Medium impact for agricultural drought in 728311 km2,18.296,-95.161
+DR-1027450,Drought,"Drought in Burundi, Democratic Republic of Congo, Central African Republic, Cameroon, Eritrea, Ethiopia, Kenya, Rwanda, Sudan, South Sudan, Chad, Tanzania, Uganda","Burundi, Democratic Republic of Congo, Central African Republic, Cameroon, Eritrea, Ethiopia, Kenya, Rwanda, Sudan, South Sudan, Chad, Tanzania, Uganda",Orange,2026-05-21,2026-11-25,Medium impact for agricultural drought in 1435673 km2,6.500,39.500
+WF-1033859,Wildfire,Forest fires in Australia,Australia,Green,2026-11-14,2026-11-29,Green impact for forestfire in 84129 ha,-19.138,122.236
+WF-1033985,Wildfire,Forest fires in South Africa,South Africa,Green,2026-11-18,2026-11-29,Green impact for forestfire in 37832 ha,-34.415,20.554
+WF-1033997,Wildfire,"Forest fires in South Sudan, Central African Republic","South Sudan, Central African Republic",Green,2026-11-16,2026-11-29,Green impact for forestfire in 33269 ha,8.200,25.158
+WF-1033937,Wildfire,Forest fires in Australia,Australia,Green,2026-11-15,2026-11-29,Green impact for forestfire in 32490 ha,-17.189,124.478
+WF-1033951,Wildfire,Forest fires in Australia,Australia,Green,2026-11-15,2026-11-29,Green impact for forestfire in 25408 ha,-14.557,127.861
+WF-1033825,Wildfire,Forest fires in Australia,Australia,Green,2026-11-13,2026-11-28,Green impact for forestfire in 18086 ha,-17.221,124.159
+WF-1034037,Wildfire,Forest fires in Australia,Australia,Green,2026-11-23,2026-11-29,Green impact for forestfire in 17132 ha,-39.834,147.941
+WF-1034061,Wildfire,Forest fires in Australia,Australia,Green,2026-11-21,2026-11-28,Green impact for forestfire in 15994 ha,-17.749,144.533
+WF-1034069,Wildfire,Forest fires in Brazil,Brazil,Green,2026-11-14,2026-11-29,Green impact for forestfire in 14799 ha,-1.242,-54.049
+WF-1034025,Wildfire,Forest fires in South Sudan,South Sudan,Green,2026-11-18,2026-11-28,Green impact for forestfire in 14638 ha,8.137,26.220
+WF-1034046,Wildfire,Forest fires in Australia,Australia,Green,2026-11-22,2026-11-28,Green impact for forestfire in 14120 ha,-18.518,126.457
+WF-1034126,Wildfire,Forest fires in Mali,Mali,Green,2026-11-27,2026-11-29,Green impact for forestfire in 14035 ha,15.815,-0.185
+WF-1034084,Wildfire,Forest fires in Brazil,Brazil,Green,2026-11-17,2026-11-30,Green impact for forestfire in 13727 ha,1.690,-50.587
+WF-1034136,Wildfire,"Forest fires in Benin, Niger, Burkina Faso","Benin, Niger, Burkina Faso",Green,2026-11-22,2026-11-29,Green impact for forestfire in 13604 ha,12.095,2.497
+WF-1034073,Wildfire,Forest fires in Mozambique,Mozambique,Green,2026-11-20,2026-11-28,Green impact for forestfire in 13578 ha,-17.835,36.638
+WF-1034125,Wildfire,Forest fires in India,India,Green,2026-11-13,2026-11-28,Green impact for forestfire in 12500 ha,25.907,78.271
+WF-1034104,Wildfire,Forest fires in Papua New Guinea,Papua New Guinea,Green,2026-11-19,2026-11-29,Green impact for forestfire in 12411 ha,-8.207,143.381
+WF-1034081,Wildfire,Forest fires in Australia,Australia,Green,2026-11-21,2026-11-29,Green impact for forestfire in 12222 ha,-14.391,126.147
+WF-1034128,Wildfire,Forest fires in Australia,Australia,Green,2026-11-17,2026-11-29,Green impact for forestfire in 12071 ha,-13.876,126.878
+WF-1034153,Wildfire,"Forest fires in Central African Republic, Chad","Central African Republic, Chad",Green,2026-11-26,2026-11-29,Green impact for forestfire in 11542 ha,9.301,21.011
+WF-1034142,Wildfire,Forest fires in Australia,Australia,Green,2026-11-29,2026-11-29,Green impact for forestfire in 10541 ha,-19.255,123.842
+WF-1034067,Wildfire,Forest fires in Australia,Australia,Green,2026-11-18,2026-11-29,Green impact for forestfire in 10384 ha,-16.409,145.122
+WF-1034032,Wildfire,Forest fires in Australia,Australia,Green,2026-11-13,2026-11-28,Green impact for forestfire in 10101 ha,-16.939,124.734
+WF-1034110,Wildfire,Forest fires in Australia,Australia,Green,2026-11-23,2026-11-29,Green impact for forestfire in 10034 ha,-14.515,143.466
+WF-1033991,Wildfire,Forest fires in Australia,Australia,Green,2026-11-17,2026-11-28,Green impact for forestfire in 9779 ha,-15.923,128.481
+WF-1034035,Wildfire,Forest fires in Madagascar,Madagascar,Green,2026-11-17,2026-11-28,Green impact for forestfire in 9484 ha,-15.071,48.317
+WF-1034133,Wildfire,"Forest fires in Togo, Benin, Burkina Faso","Togo, Benin, Burkina Faso",Green,2026-11-26,2026-11-29,Green impact for forestfire in 9308 ha,10.938,1.235
+WF-1034092,Wildfire,Forest fires in Australia,Australia,Green,2026-11-22,2026-11-28,Green impact for forestfire in 9302 ha,-16.735,124.727
+WF-1034026,Wildfire,Forest fires in Brazil,Brazil,Green,2026-11-14,2026-11-29,Green impact for forestfire in 9184 ha,-1.226,-53.831
+WF-1034050,Wildfire,Forest fires in Brazil,Brazil,Green,2026-11-17,2026-11-30,Green impact for forestfire in 8702 ha,-0.367,-51.637
+WF-1034124,Wildfire,Forest fires in South Sudan,South Sudan,Green,2026-11-16,2026-11-29,Green impact for forestfire in 8680 ha,8.797,29.880
+WF-1034148,Wildfire,Forest fires in South Sudan,South Sudan,Green,2026-11-21,2026-11-29,Green impact for forestfire in 8651 ha,8.947,32.704
+WF-1034144,Wildfire,"Forest fires in Central African Republic, Chad","Central African Republic, Chad",Green,2026-11-26,2026-11-29,Green impact for forestfire in 8623 ha,9.288,21.005
+WF-1034135,Wildfire,"Forest fires in Ethiopia, South Sudan","Ethiopia, South Sudan",Green,2026-11-24,2026-11-29,Green impact for forestfire in 8581 ha,8.210,33.506
+WF-1034093,Wildfire,Forest fires in Australia,Australia,Green,2026-11-22,2026-11-29,Green impact for forestfire in 8455 ha,-15.464,125.410
+WF-1034098,Wildfire,Forest fires in South Sudan,South Sudan,Green,2026-11-23,2026-11-27,Green impact for forestfire in 8388 ha,7.459,26.918
+WF-1034120,Wildfire,Forest fires in Central African Republic,Central African Republic,Green,2026-11-23,2026-11-28,Green impact for forestfire in 8175 ha,9.234,22.320
+WF-1034130,Wildfire,Forest fires in South Sudan,South Sudan,Green,2026-11-26,2026-11-29,Green impact for forestfire in 7999 ha,7.408,31.998
+WF-1034145,Wildfire,Forest fires in Australia,Australia,Green,2026-11-24,2026-11-29,Green impact for forestfire in 7750 ha,-20.307,134.930
+WF-1034044,Wildfire,Forest fires in Madagascar,Madagascar,Green,2026-11-16,2026-11-29,Green impact for forestfire in 7732 ha,-15.632,48.444
+WF-1034105,Wildfire,Forest fires in Australia,Australia,Green,2026-11-17,2026-11-29,Green impact for forestfire in 7683 ha,-19.286,124.081
+WF-1034051,Wildfire,Forest fires in Madagascar,Madagascar,Green,2026-11-16,2026-11-29,Green impact for forestfire in 7657 ha,-15.647,48.298
+WF-1034065,Wildfire,Forest fires in Australia,Australia,Green,2026-11-20,2026-11-29,Green impact for forestfire in 7654 ha,-14.013,135.259
+WF-1034117,Wildfire,Forest fires in South Sudan,South Sudan,Green,2026-11-25,2026-11-29,Green impact for forestfire in 7544 ha,6.899,27.351
+WF-1034134,Wildfire,"Forest fires in Ethiopia, South Sudan","Ethiopia, South Sudan",Green,2026-11-25,2026-11-29,Green impact for forestfire in 7278 ha,8.654,33.681
+WF-1034118,Wildfire,Forest fires in South Sudan,South Sudan,Green,2026-11-25,2026-11-29,Green impact for forestfire in 7213 ha,9.069,32.069
+WF-1034140,Wildfire,Forest fires in Australia,Australia,Green,2026-11-27,2026-11-29,Green impact for forestfire in 7196 ha,-18.930,122.044
+WF-1034031,Wildfire,Forest fires in Australia,Australia,Green,2026-11-15,2026-11-29,Green impact for forestfire in 7167 ha,-15.441,125.283
+WF-1034116,Wildfire,"Forest fires in Niger, Burkina Faso","Niger, Burkina Faso",Green,2026-11-26,2026-11-29,Green impact for forestfire in 7123 ha,13.901,0.899
+WF-1034021,Wildfire,Forest fires in Brazil,Brazil,Green,2026-11-17,2026-11-30,Green impact for forestfire in 7112 ha,-1.234,-51.770
+WF-1034076,Wildfire,Forest fires in South Sudan,South Sudan,Green,2026-11-16,2026-11-29,Green impact for forestfire in 7046 ha,8.131,26.513
+WF-1034100,Wildfire,Forest fires in Central African Republic,Central African Republic,Green,2026-11-21,2026-11-29,Green impact for forestfire in 6849 ha,9.124,21.602
+WF-1034131,Wildfire,Forest fires in South Sudan,South Sudan,Green,2026-11-23,2026-11-28,Green impact for forestfire in 6692 ha,7.109,26.556
+WF-1034075,Wildfire,Forest fires in Madagascar,Madagascar,Green,2026-11-17,2026-11-29,Green impact for forestfire in 6677 ha,-18.799,44.452
+WF-1034143,Wildfire,Forest fires in Australia,Australia,Green,2026-11-28,2026-11-29,Green impact for forestfire in 6663 ha,-17.094,126.257
+WF-1034068,Wildfire,Forest fires in Brazil,Brazil,Green,2026-11-15,2026-11-30,Green impact for forestfire in 6617 ha,-3.527,-54.339
+WF-1034060,Wildfire,Forest fires in Brazil,Brazil,Green,2026-11-13,2026-11-28,Green impact for forestfire in 6564 ha,-0.945,-51.726
+WF-1034127,Wildfire,Forest fires in Brazil,Brazil,Green,2026-11-22,2026-11-30,Green impact for forestfire in 6549 ha,-3.380,-53.959
+WF-1034115,Wildfire,Forest fires in South Sudan,South Sudan,Green,2026-11-26,2026-11-27,Green impact for forestfire in 6495 ha,6.849,26.854
+WF-1034113,Wildfire,Forest fires in Australia,Australia,Green,2026-11-18,2026-11-28,Green impact for forestfire in 6464 ha,-18.388,144.790
+WF-1034066,Wildfire,Forest fires in Australia,Australia,Green,2026-11-19,2026-11-28,Green impact for forestfire in 6445 ha,-14.325,134.934
+WF-1034106,Wildfire,Forest fires in Brazil,Brazil,Green,2026-11-14,2026-11-28,Green impact for forestfire in 6412 ha,-1.309,-54.065
+WF-1034109,Wildfire,Forest fires in South Sudan,South Sudan,Green,2026-11-24,2026-11-28,Green impact for forestfire in 6254 ha,8.090,26.349
+WF-1034119,Wildfire,Forest fires in South Sudan,South Sudan,Green,2026-11-24,2026-11-29,Green impact for forestfire in 6149 ha,8.004,29.763
+WF-1034108,Wildfire,Forest fires in Brazil,Brazil,Green,2026-11-18,2026-11-29,Green impact for forestfire in 6058 ha,-2.247,-46.488
+WF-1034132,Wildfire,Forest fires in Australia,Australia,Green,2026-11-26,2026-11-29,Green impact for forestfire in 6057 ha,-15.613,143.660
+WF-1034097,Wildfire,Forest fires in South Sudan,South Sudan,Green,2026-11-24,2026-11-27,Green impact for forestfire in 6045 ha,8.296,25.357
+WF-1034121,Wildfire,Forest fires in South Sudan,South Sudan,Green,2026-11-23,2026-11-28,Green impact for forestfire in 6027 ha,7.988,29.589
+WF-1034114,Wildfire,Forest fires in South Sudan,South Sudan,Green,2026-11-26,2026-11-27,Green impact for forestfire in 6026 ha,8.331,31.520
+WF-1034156,Wildfire,Forest fires in Australia,Australia,Green,2026-11-29,2026-11-29,Green impact for forestfire in 5943 ha,-17.379,124.393
+WF-1034079,Wildfire,Forest fires in Australia,Australia,Green,2026-11-22,2026-11-28,Green impact for forestfire in 5917 ha,-14.532,126.137
+WF-1034138,Wildfire,Forest fires in Cameroon,Cameroon,Green,2026-11-22,2026-11-29,Green impact for forestfire in 5891 ha,8.175,13.375
+WF-1034074,Wildfire,Forest fires in Madagascar,Madagascar,Green,2026-11-17,2026-11-29,Green impact for forestfire in 5880 ha,-15.541,48.278
+WF-1034123,Wildfire,"Forest fires in Sudan, South Sudan","Sudan, South Sudan",Green,2026-11-17,2026-11-29,Green impact for forestfire in 5877 ha,9.744,27.213
+WF-1034099,Wildfire,Forest fires in South Sudan,South Sudan,Green,2026-11-23,2026-11-28,Green impact for forestfire in 5863 ha,7.634,32.256
+WF-1034154,Wildfire,Forest fires in Central African Republic,Central African Republic,Green,2026-11-25,2026-11-29,Green impact for forestfire in 5822 ha,9.085,21.486
+WF-1034147,Wildfire,"Forest fires in Central African Republic, Chad","Central African Republic, Chad",Green,2026-11-23,2026-11-29,Green impact for forestfire in 5794 ha,10.570,22.032
+WF-1034085,Wildfire,"Forest fires in Bolivia, Brazil","Bolivia, Brazil",Green,2026-11-17,2026-11-28,Green impact for forestfire in 5779 ha,-12.521,-63.867
+WF-1034096,Wildfire,Forest fires in Mali,Mali,Green,2026-11-24,2026-11-27,Green impact for forestfire in 5763 ha,15.807,0.112
+WF-1034107,Wildfire,Forest fires in Australia,Australia,Green,2026-11-24,2026-11-28,Green impact for forestfire in 5714 ha,-18.105,145.183
+WF-1033998,Wildfire,Forest fires in Australia,Australia,Green,2026-11-15,2026-11-28,Green impact for forestfire in 5625 ha,-15.919,125.106
+WF-1034129,Wildfire,Forest fires in Brazil,Brazil,Green,2026-11-13,2026-11-28,Green impact for forestfire in 5606 ha,-3.457,-54.328
+WF-1034122,Wildfire,"Forest fires in Sudan, South Sudan","Sudan, South Sudan",Green,2026-11-22,2026-11-29,Green impact for forestfire in 5428 ha,9.782,30.506
+WF-1034111,Wildfire,Forest fires in Australia,Australia,Green,2026-11-22,2026-11-29,Green impact for forestfire in 5423 ha,-17.425,145.152
+WF-1034112,Wildfire,"Forest fires in Togo, Burkina Faso, Benin","Togo, Burkina Faso, Benin",Green,2026-11-20,2026-11-27,Green impact for forestfire in 5376 ha,11.005,0.634
+WF-1034101,Wildfire,Forest fires in South Sudan,South Sudan,Green,2026-11-18,2026-11-28,Green impact for forestfire in 5372 ha,9.233,31.578
+WF-1034149,Wildfire,Forest fires in Madagascar,Madagascar,Green,2026-11-14,2026-11-29,Green impact for forestfire in 5324 ha,-16.906,48.757
+WF-1034158,Wildfire,Forest fires in Brazil,Brazil,Green,2026-11-27,2026-11-30,Green impact for forestfire in 5286 ha,-4.745,-46.655
+WF-1034103,Wildfire,Forest fires in South Sudan,South Sudan,Green,2026-11-13,2026-11-27,Green impact for forestfire in 5274 ha,8.818,30.039
+WF-1034150,Wildfire,Forest fires in Central African Republic,Central African Republic,Green,2026-11-27,2026-11-29,Green impact for forestfire in 5233 ha,8.246,19.922
+WF-1034090,Wildfire,Forest fires in Brazil,Brazil,Green,2026-11-16,2026-11-30,Green impact for forestfire in 5225 ha,-3.089,-54.351
+WF-1034102,Wildfire,"Forest fires in South Sudan, Sudan","South Sudan, Sudan",Green,2026-11-15,2026-11-27,Green impact for forestfire in 5213 ha,8.643,24.607
+WF-1034157,Wildfire,Forest fires in Australia,Australia,Green,2026-11-28,2026-11-29,Green impact for forestfire in 5202 ha,-19.630,123.342
+WF-1034146,Wildfire,Forest fires in Papua New Guinea,Papua New Guinea,Green,2026-11-20,2026-11-29,Green impact for forestfire in 5191 ha,-8.873,143.289
+WF-1034152,Wildfire,Forest fires in Mali,Mali,Green,2026-11-26,2026-11-29,Green impact for forestfire in 5167 ha,15.829,-0.042
+WF-1034151,Wildfire,Forest fires in South Sudan,South Sudan,Green,2026-11-26,2026-11-29,Green impact for forestfire in 5161 ha,9.226,31.851
+WF-1034141,Wildfire,Forest fires in Chad,Chad,Green,2026-11-26,2026-11-29,Green impact for forestfire in 5122 ha,11.938,18.793
+WF-1034155,Wildfire,Forest fires in Cameroon,Cameroon,Green,2026-11-24,2026-11-29,Green impact for forestfire in 5039 ha,8.255,12.562
+WF-1034139,Wildfire,Forest fires in Mozambique,Mozambique,Green,2026-11-21,2026-11-28,Green impact for forestfire in 5039 ha,-18.709,35.913
+WF-1034137,Wildfire,Forest fires in Nigeria,Nigeria,Green,2026-11-15,2026-11-28,Green impact for forestfire in 5037 ha,9.626,8.903

@@ -1,0 +1,2 @@
+storm,basin,source,status,wind_kt,pressure_mb,lat,lon,movement,peak_wind_kt,gdacs_alert,state,as_of_utc
+Xavier,South Pacific,JTWC via GDACS,Ended (last GDACS position),,,-11.8,-168.8,,130,Green,recent,2026-11-23 00:00
