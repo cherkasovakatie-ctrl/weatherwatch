@@ -82,9 +82,12 @@ for k, (la, lo) in PTS.items():
 RIDGE = {'coast40': (40, -130), 'coast33': (33, -125), 'alaska50': (50, -140)}
 for k, (la, lo) in RIDGE.items():
     om(f'om_ridge_{k}.json', FC, latitude=la, longitude=lo, hourly='geopotential_height_500hPa', past_days=7, forecast_days=16, timezone='UTC')
+    # Climatology window follows the run date (40 days back to 30 days ahead, same calendar days in 2021-2025),
+    # so the ±7-day normal covers every observed and forecast day of the ridge watch.
     for y in range(2021, 2026):
+        c = TODAY.replace(year=y, day=min(TODAY.day, 28))
         om(f'om_ridge_{k}_{y}.json', 'https://historical-forecast-api.open-meteo.com/v1/forecast', latitude=la, longitude=lo,
-           hourly='geopotential_height_500hPa', start_date=f'{y}-10-01', end_date=f'{y}-11-25', timezone='UTC')
+           hourly='geopotential_height_500hPa', start_date=(c - dt.timedelta(40)).isoformat(), end_date=(c + dt.timedelta(30)).isoformat(), timezone='UTC')
 om('om_coast_lax.json', FC, latitude=33.94, longitude=-118.41, hourly='pressure_msl,wind_gusts_10m,relative_humidity_2m', past_days=7, forecast_days=7,
    timezone='America/Los_Angeles', wind_speed_unit='mph')
 om('om_coast_tonopah.json', FC, latitude=38.07, longitude=-117.09, hourly='pressure_msl', past_days=7, forecast_days=7, timezone='America/Los_Angeles')
