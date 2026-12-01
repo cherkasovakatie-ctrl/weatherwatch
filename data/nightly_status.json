@@ -1,18 +1,18 @@
 {
- "run_utc": "2026-11-29T22:38:24.959Z",
- "run_local": "2026-11-29 14:38",
+ "run_utc": "2026-12-01T06:42:17.461Z",
+ "run_local": "2026-11-30 22:42",
  "results": [
   {
    "id": "earthquakes",
    "ok": true,
-   "rows": 472,
-   "newest": "2026-11-29 21:48"
+   "rows": 486,
+   "newest": "2026-12-01 01:31"
   },
   {
    "id": "local_obs",
    "ok": true,
-   "rows": 36,
-   "newest": "2026-11-29 13:45"
+   "rows": 37,
+   "newest": "2026-11-30 22:20"
   },
   {
    "id": "local_periods",
@@ -22,56 +22,59 @@
   },
   {
    "id": "local_hourly",
-   "ok": false,
-   "error": "https://api.open-meteo.com/v1/forecast?latitude=34.2&longitude=-118.36&timezone=America%2FLos_Angeles&past_days=2&forecast_days=7&temperature_unit=fahrenheit&wind_speed_unit=mph&precipitation_unit=inch&hourly=temperature_2m,relative_humidity_2m,dew_point_2m,precipitation_probability,precipitation,pressure_msl,wind_speed_10m,wind_gusts_10m,wind_direction_10m,uv_index: HTTP 429 (second try after the first: pressure_msl,wind_speed_10m,wind_gusts_10m,wind_direction_10m,uv_index: HTTP 429)"
+   "ok": true,
+   "rows": 216,
+   "newest": "2026-12-06 23:00",
+   "note": "succeeded on the second try (first: nd_gusts_10m,wind_direction_10m,uv_index: fetch failed (UND_ERR_CONNECT_TIMEOUT))"
   },
   {
    "id": "local_tides",
    "ok": true,
    "rows": 192,
-   "newest": "2026-12-03 23:00"
+   "newest": "2026-12-04 23:00"
   },
   {
    "id": "local_hilo",
    "ok": true,
    "rows": 31,
-   "newest": "2026-12-03 23:17"
+   "newest": "2026-12-04 23:56"
   },
   {
    "id": "local_watertemp",
    "ok": true,
    "rows": 72,
-   "newest": "2026-11-29 14:00"
+   "newest": "2026-11-30 22:00"
   },
   {
    "id": "fires_global_grid",
    "ok": true,
-   "rows": 2587,
+   "rows": 2538,
    "newest": "9.5"
   },
   {
    "id": "fires_socal",
    "ok": true,
-   "rows": 95,
-   "newest": "2026-11-29"
+   "rows": 71,
+   "newest": "2026-11-30"
   },
   {
    "id": "space_daily",
    "ok": true,
    "rows": 31,
-   "newest": "2026-11-29",
+   "newest": "2026-11-30",
    "note": "1 new, 5 values updated"
   },
   {
    "id": "calfire_active",
    "ok": true,
-   "rows": 0
+   "rows": 1,
+   "newest": "Clayton"
   },
   {
    "id": "coral_dhw",
    "ok": true,
-   "rows": 697,
-   "newest": "2026-11-28",
+   "rows": 698,
+   "newest": "2026-11-29",
    "note": "1 new, 0 values updated"
   },
   {
@@ -85,21 +88,21 @@
    "ok": true,
    "rows": 170,
    "newest": "2026-12-31",
-   "note": "0 new, 2 values updated"
+   "note": "0 new, 3 values updated"
   },
   {
    "id": "mjo_daily",
    "ok": true,
    "rows": 150,
-   "newest": "2026-11-25",
+   "newest": "2026-11-26",
    "note": "1 new days, 4 days revised by the source"
   },
   {
    "id": "cdec_reservoirs",
    "ok": true,
    "rows": 13,
-   "newest": "2026-11-28",
-   "note": "report of 2026-11-28"
+   "newest": "2026-11-29",
+   "note": "report of 2026-11-29"
   },
   {
    "id": "seaice_clim",
@@ -146,16 +149,16 @@
   {
    "id": "storm_fixes",
    "ok": true,
-   "rows": 213,
+   "rows": 189,
    "newest": "Xavier",
-   "note": "213 IBTrACS fixes, 213 checked against the old file, 0 existing rows kept (advisories, or storms not in IBTrACS)"
+   "note": "189 IBTrACS fixes, 189 checked against the old file, 0 existing rows kept (advisories, or storms not in IBTrACS)"
   },
   {
    "id": "sst_weekly",
    "ok": true,
-   "rows": 2360,
-   "newest": "2026-11-18",
-   "note": "0 new, 0 values updated"
+   "rows": 2361,
+   "newest": "2026-11-25",
+   "note": "1 new, 4 values updated"
   },
   {
    "id": "sst_monthly",

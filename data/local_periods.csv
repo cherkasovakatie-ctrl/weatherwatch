@@ -1,15 +1,15 @@
 period,start,temp_f,precip_chance,wind,forecast,is_day
-This Afternoon,2026-11-29 14:00,74,7,5 mph S,Partly Sunny,True
-Tonight,2026-11-29 18:00,57,64,0 to 5 mph S,Light Rain Likely,False
-Monday,2026-11-30 06:00,69,64,0 to 5 mph S,Light Rain Likely then Chance Rain Showers,True
-Monday Night,2026-11-30 18:00,54,100,5 to 10 mph SSE,Rain,False
-Tuesday,2026-12-01 06:00,64,100,10 to 15 mph ESE,Heavy Rain,True
-Tuesday Night,2026-12-01 18:00,51,99,10 to 15 mph NNE,Rain,False
-Wednesday,2026-12-02 06:00,71,3,0 to 10 mph WNW,Sunny,True
-Wednesday Night,2026-12-02 18:00,50,1,0 to 5 mph NNE,Mostly Clear,False
-Thursday,2026-12-03 06:00,70,25,0 to 5 mph ESE,Mostly Sunny then Chance Light Rain,True
-Thursday Night,2026-12-03 18:00,52,71,0 to 5 mph SE,Light Rain Likely,False
-Friday,2026-12-04 06:00,66,71,0 to 5 mph SSE,Light Rain Likely,True
-Friday Night,2026-12-04 18:00,47,54,5 mph WNW,Chance Light Rain,False
-Saturday,2026-12-05 06:00,67,12,0 to 5 mph E,Sunny,True
-Saturday Night,2026-12-05 18:00,46,27,5 mph NNE,Partly Cloudy then Chance Light Rain,False
+Tonight,2026-11-30 22:00,58,100,10 to 20 mph SSE,Heavy Rain,False
+Tuesday,2026-12-01 06:00,64,100,10 to 20 mph ESE,Heavy Rain,True
+Tuesday Night,2026-12-01 18:00,51,100,5 to 10 mph NE,Rain,False
+Wednesday,2026-12-02 06:00,70,18,0 to 5 mph NW,Slight Chance Light Rain then Sunny,True
+Wednesday Night,2026-12-02 18:00,51,5,0 to 5 mph ESE,Partly Cloudy,False
+Thursday,2026-12-03 06:00,68,52,5 mph SE,Chance Light Rain,True
+Thursday Night,2026-12-03 18:00,50,52,5 mph SSW,Chance Light Rain,False
+Friday,2026-12-04 06:00,65,23,5 to 10 mph WNW,Slight Chance Light Rain,True
+Friday Night,2026-12-04 18:00,44,17,5 to 15 mph NNW,Slight Chance Light Rain then Mostly Clear,False
+Saturday,2026-12-05 06:00,66,3,0 to 5 mph NNW,Sunny,True
+Saturday Night,2026-12-05 18:00,44,10,0 to 5 mph N,Mostly Clear,False
+Sunday,2026-12-06 06:00,66,22,0 to 5 mph E,Slight Chance Light Rain,True
+Sunday Night,2026-12-06 18:00,44,22,5 to 10 mph NNE,Slight Chance Light Rain then Partly Cloudy,False
+Monday,2026-12-07 06:00,67,5,5 to 10 mph N,Sunny,True
