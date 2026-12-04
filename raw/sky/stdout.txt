@@ -1,18 +1,18 @@
 usgs_1973.csv 327215 bytes
 usgs_1978.csv 284807 bytes
-usgs_1983.csv 387526 bytes
+usgs_1983.csv 387524 bytes
 usgs_1988.csv 394733 bytes
-usgs_1993.csv 410650 bytes
-usgs_1998.csv 371542 bytes
-usgs_2003.csv 455357 bytes
+usgs_1993.csv 410691 bytes
+usgs_1998.csv 371549 bytes
+usgs_2003.csv 455338 bytes
 usgs_2008.csv 462467 bytes
-usgs_2013.csv 397519 bytes
-usgs_2018.csv 428114 bytes
-usgs_2023.csv 343336 bytes
-gvp_eruptions.csv 2151318 bytes
-gvp_volcanoes.csv 1884180 bytes
-gvp_weekly_rss.xml 31540 bytes
-archived weekly report 12_November_18_November_2026
-kp_ap_sn_f107_since_1932.txt 5515168 bytes
+usgs_2013.csv 397528 bytes
+usgs_2018.csv 428118 bytes
+usgs_2023.csv 344863 bytes
+gvp_eruptions.csv 2162791 bytes
+gvp_volcanoes.csv 1885389 bytes
+gvp_weekly_rss.xml 30784 bytes
+archived weekly report 26_November_2_December_2026
+kp_ap_sn_f107_since_1932.txt 5516281 bytes
 pb2002_boundaries.json 226378 bytes
 pb2002_plates.json 327718 bytes
