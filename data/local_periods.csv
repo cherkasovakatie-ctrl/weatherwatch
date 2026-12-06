@@ -1,15 +1,15 @@
 period,start,temp_f,precip_chance,wind,forecast,is_day
-This Afternoon,2026-12-05 14:00,65,0,0 mph,Mostly Sunny,True
-Tonight,2026-12-05 18:00,44,0,0 to 5 mph N,Partly Cloudy,False
-Sunday,2026-12-06 06:00,66,5,0 to 10 mph NNE,Sunny,True
-Sunday Night,2026-12-06 18:00,44,5,0 to 10 mph NNE,Partly Cloudy,False
-Monday,2026-12-07 06:00,67,2,5 to 10 mph NNE,Sunny,True
-Monday Night,2026-12-07 18:00,45,0,5 to 15 mph N,Clear,False
-Tuesday,2026-12-08 06:00,70,0,10 mph NNE,Sunny,True
-Tuesday Night,2026-12-08 18:00,46,0,5 to 15 mph N,Clear,False
-Wednesday,2026-12-09 06:00,72,0,5 mph N,Sunny,True
-Wednesday Night,2026-12-09 18:00,47,0,5 to 15 mph N,Clear,False
-Thursday,2026-12-10 06:00,75,0,0 to 5 mph NW,Sunny,True
+This Afternoon,2026-12-06 14:00,66,1,0 to 5 mph NNE,Sunny,True
+Tonight,2026-12-06 18:00,47,2,0 to 10 mph N,Mostly Clear,False
+Monday,2026-12-07 06:00,69,1,5 to 15 mph NNE,Sunny,True
+Monday Night,2026-12-07 18:00,47,0,5 to 15 mph N,Clear,False
+Tuesday,2026-12-08 06:00,74,0,5 to 10 mph N,Sunny,True
+Tuesday Night,2026-12-08 18:00,49,0,5 to 15 mph N,Clear,False
+Wednesday,2026-12-09 06:00,76,0,5 to 10 mph N,Sunny,True
+Wednesday Night,2026-12-09 18:00,48,0,5 to 15 mph N,Clear,False
+Thursday,2026-12-10 06:00,75,0,0 to 10 mph NNW,Sunny,True
 Thursday Night,2026-12-10 18:00,48,0,0 to 5 mph NNW,Clear,False
-Friday,2026-12-11 06:00,71,0,0 to 5 mph NW,Sunny,True
-Friday Night,2026-12-11 18:00,46,0,5 to 15 mph NNW,Clear,False
+Friday,2026-12-11 06:00,71,0,0 to 5 mph WNW,Sunny,True
+Friday Night,2026-12-11 18:00,46,0,5 to 10 mph NNW,Mostly Clear,False
+Saturday,2026-12-12 06:00,68,0,5 to 10 mph N,Sunny,True
+Saturday Night,2026-12-12 18:00,46,0,5 to 15 mph N,Mostly Clear,False
