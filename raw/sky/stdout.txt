@@ -8,11 +8,11 @@ usgs_2003.csv 455338 bytes
 usgs_2008.csv 462467 bytes
 usgs_2013.csv 397528 bytes
 usgs_2018.csv 428118 bytes
-usgs_2023.csv 344863 bytes
-gvp_eruptions.csv 2162791 bytes
-gvp_volcanoes.csv 1885389 bytes
+usgs_2023.csv 345972 bytes
+gvp_eruptions.csv 2176565 bytes
+gvp_volcanoes.csv 1886598 bytes
 gvp_weekly_rss.xml 30784 bytes
 archived weekly report 26_November_2_December_2026
-kp_ap_sn_f107_since_1932.txt 5516281 bytes
+kp_ap_sn_f107_since_1932.txt 5517394 bytes
 pb2002_boundaries.json 226378 bytes
 pb2002_plates.json 327718 bytes
