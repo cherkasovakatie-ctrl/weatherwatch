@@ -1,109 +1,34 @@
 date,time_utc,lat,lon,frp_mw,confidence,satellite,day_night,km_from_home,days_at_site,kind
-2026-12-06,08:49,32.4961,-116.8379,1.71,nominal,N20,N,235.3,1,Possible fire
-2026-12-06,10:30,32.4993,-116.8365,0.83,nominal,N20,N,235.1,1,Possible fire
-2026-12-06,10:30,33.6131,-117.8233,0.61,nominal,N20,N,80.9,4,Persistent heat source (likely industrial)
-2026-12-06,10:30,33.7928,-117.4760,0.47,nominal,N20,N,94.3,4,Persistent heat source (likely industrial)
-2026-12-06,10:30,33.8194,-118.2466,0.51,nominal,N20,N,40.8,4,Persistent heat source (likely industrial)
-2026-12-06,10:30,34.1559,-118.1928,0.74,nominal,N20,N,18.6,4,Persistent heat source (likely industrial)
-2026-12-06,10:30,34.3368,-118.5188,1.14,nominal,N20,N,22.2,4,Persistent heat source (likely industrial)
-2026-12-06,20:08,35.5338,-115.4504,2.69,nominal,N20,D,308.8,3,Persistent heat source (likely industrial)
-2026-12-06,20:08,35.5731,-115.4845,3.01,nominal,N20,D,308.2,3,Persistent heat source (likely industrial)
-2026-12-06,20:08,35.5739,-115.4812,2.85,nominal,N20,D,308.5,3,Persistent heat source (likely industrial)
-2026-12-07,08:30,32.5392,-114.9407,2.27,nominal,N20,N,368.2,1,Possible fire
-2026-12-07,08:30,32.5414,-114.9439,2.31,nominal,N20,N,367.9,1,Possible fire
-2026-12-07,10:10,32.4873,-116.7857,0.77,nominal,N20,N,239.1,2,Possible fire
-2026-12-07,10:10,32.4978,-116.7923,1.13,nominal,N20,N,237.8,2,Possible fire
-2026-12-07,10:10,32.5387,-114.9364,2.11,nominal,N20,N,368.6,1,Possible fire
-2026-12-07,10:10,32.8575,-117.1465,0.26,nominal,N20,N,185.8,3,Persistent heat source (likely industrial)
-2026-12-07,10:10,33.4910,-117.6174,0.61,nominal,N20,N,103.8,3,Persistent heat source (likely industrial)
-2026-12-07,10:10,33.6151,-117.8240,0.57,nominal,N20,N,80.7,4,Persistent heat source (likely industrial)
-2026-12-07,10:10,33.7745,-118.2200,0.79,nominal,N20,N,46.3,3,Persistent heat source (likely industrial)
-2026-12-07,10:10,33.7781,-118.2375,0.95,nominal,N20,N,45.4,3,Persistent heat source (likely industrial)
-2026-12-07,10:10,33.7925,-117.4744,1.02,nominal,N20,N,94.4,4,Persistent heat source (likely industrial)
-2026-12-07,10:10,33.8199,-118.2438,1.53,nominal,N20,N,40.8,4,Persistent heat source (likely industrial)
-2026-12-07,10:10,33.8540,-118.3320,1.36,nominal,N20,N,35.1,3,Persistent heat source (likely industrial)
-2026-12-07,10:10,34.0787,-117.5006,0.86,nominal,N20,N,82.9,1,Possible fire
-2026-12-07,10:10,34.1436,-117.4287,0.34,nominal,N20,N,88.9,3,Persistent heat source (likely industrial)
-2026-12-07,10:10,34.1448,-117.4295,0.33,nominal,N20,N,88.9,3,Persistent heat source (likely industrial)
-2026-12-07,10:10,34.1532,-118.1948,1.88,nominal,N20,N,18.5,4,Persistent heat source (likely industrial)
-2026-12-07,10:10,34.3367,-118.5201,1.80,nominal,N20,N,22.3,4,Persistent heat source (likely industrial)
-2026-12-07,10:10,34.4328,-118.6466,1.57,nominal,N20,N,37.7,3,Persistent heat source (likely industrial)
-2026-12-07,10:10,34.6097,-117.3373,1.52,nominal,N20,N,108.9,3,Persistent heat source (likely industrial)
-2026-12-07,10:10,34.6233,-117.1007,1.08,nominal,N20,N,129.2,3,Persistent heat source (likely industrial)
-2026-12-07,19:51,35.5344,-115.4504,4.20,nominal,N20,D,308.8,3,Persistent heat source (likely industrial)
-2026-12-07,19:51,35.5555,-115.4719,6.96,nominal,N20,D,308.3,1,Possible fire
-2026-12-07,19:51,35.5757,-115.4832,6.12,nominal,N20,D,308.5,3,Persistent heat source (likely industrial)
-2026-12-07,21:29,35.5331,-115.4485,3.43,nominal,N20,D,308.9,3,Persistent heat source (likely industrial)
-2026-12-07,21:29,35.5577,-115.4663,2.72,nominal,N20,D,308.8,1,Possible fire
-2026-12-07,21:29,35.5722,-115.4796,2.63,nominal,N20,D,308.6,3,Persistent heat source (likely industrial)
-2026-12-07,21:29,35.5750,-115.4796,3.37,nominal,N20,D,308.7,3,Persistent heat source (likely industrial)
-2026-12-07,21:29,35.7333,-118.5467,6.34,nominal,N20,D,174.9,3,Possible fire
-2026-12-08,09:51,32.5986,-117.0136,1.03,nominal,N20,N,216.3,2,Possible fire
-2026-12-08,09:51,32.8590,-117.1480,1.03,nominal,N20,N,185.6,3,Persistent heat source (likely industrial)
-2026-12-08,09:51,32.8596,-117.0307,0.46,nominal,N20,N,192.5,2,Possible fire
-2026-12-08,09:51,33.4942,-117.6172,1.05,nominal,N20,N,103.6,3,Persistent heat source (likely industrial)
-2026-12-08,09:51,33.6144,-117.8251,1.01,nominal,N20,N,80.7,4,Persistent heat source (likely industrial)
-2026-12-08,09:51,33.7783,-118.2355,0.53,nominal,N20,N,45.4,3,Persistent heat source (likely industrial)
-2026-12-08,09:51,33.7789,-118.2397,0.61,nominal,N20,N,45.3,3,Persistent heat source (likely industrial)
-2026-12-08,09:51,33.7947,-117.4748,1.75,nominal,N20,N,94.3,4,Persistent heat source (likely industrial)
-2026-12-08,09:51,33.8204,-118.2428,1.25,nominal,N20,N,40.8,4,Persistent heat source (likely industrial)
-2026-12-08,09:51,33.8523,-118.3339,0.93,nominal,N20,N,35.2,3,Persistent heat source (likely industrial)
-2026-12-08,09:51,33.8556,-118.3331,0.93,nominal,N20,N,34.9,3,Persistent heat source (likely industrial)
-2026-12-08,09:51,33.8781,-116.9982,0.46,nominal,N20,N,132.6,1,Possible fire
-2026-12-08,09:51,33.9094,-118.4119,1.02,nominal,N20,N,28.5,1,Possible fire
-2026-12-08,09:51,34.0367,-118.1043,0.57,nominal,N20,N,30.3,2,Possible fire
-2026-12-08,09:51,34.0382,-117.5593,0.41,nominal,N20,N,78.2,2,Possible fire
-2026-12-08,09:51,34.0683,-117.7181,0.71,nominal,N20,N,63.2,1,Possible fire
-2026-12-08,09:51,34.1431,-117.4300,0.54,nominal,N20,N,88.8,3,Persistent heat source (likely industrial)
-2026-12-08,09:51,34.1539,-118.1952,1.16,nominal,N20,N,18.4,4,Persistent heat source (likely industrial)
-2026-12-08,09:51,34.2424,-118.3816,0.39,nominal,N20,N,8.7,1,Possible fire
-2026-12-08,09:51,34.3357,-118.5185,1.45,nominal,N20,N,22.1,4,Persistent heat source (likely industrial)
-2026-12-08,09:51,34.3554,-116.8541,1.02,nominal,N20,N,143.2,1,Possible fire
-2026-12-08,09:51,34.4308,-118.6435,1.04,nominal,N20,N,37.3,3,Persistent heat source (likely industrial)
-2026-12-08,09:51,34.6090,-117.3376,1.13,nominal,N20,N,108.9,3,Persistent heat source (likely industrial)
-2026-12-08,09:51,34.6236,-117.0994,1.14,nominal,N20,N,129.4,3,Persistent heat source (likely industrial)
-2026-12-08,21:10,32.4525,-116.8120,3.55,nominal,N20,D,240.6,2,Possible fire
-2026-12-08,21:10,33.3273,-115.5819,8.10,nominal,N20,D,276.3,1,Possible fire
-2026-12-08,21:10,34.3340,-118.5203,2.31,nominal,N20,D,22.0,4,Persistent heat source (likely industrial)
-2026-12-08,21:12,34.9660,-120.3050,2.91,nominal,N20,D,196.3,1,Possible fire
-2026-12-08,21:12,35.5337,-115.4498,1.92,nominal,N20,D,308.8,3,Persistent heat source (likely industrial)
-2026-12-08,21:12,35.5429,-120.4964,5.06,nominal,N20,D,245.4,1,Possible fire
-2026-12-08,21:12,35.5738,-115.4834,1.36,nominal,N20,D,308.4,3,Persistent heat source (likely industrial)
-2026-12-08,21:12,35.6412,-120.3822,5.93,nominal,N20,D,244.5,1,Possible fire
-2026-12-08,21:12,35.7098,-120.6323,3.11,nominal,N20,D,266.6,1,Possible fire
-2026-12-08,21:12,35.7124,-120.6373,3.11,nominal,N20,D,267.2,1,Possible fire
-2026-12-08,21:12,35.7131,-120.6330,3.11,nominal,N20,D,266.9,1,Possible fire
-2026-12-08,21:12,35.7317,-118.5459,17.12,nominal,N20,D,174.7,3,Possible fire
 2026-12-09,09:32,34.1147,-117.9263,0.56,nominal,N20,N,43.5,1,Possible fire
 2026-12-09,09:32,34.1414,-117.4278,0.81,nominal,N20,N,89.0,3,Persistent heat source (likely industrial)
 2026-12-09,09:32,34.1550,-118.1919,1.00,nominal,N20,N,18.7,4,Persistent heat source (likely industrial)
-2026-12-09,09:32,34.2897,-118.8009,0.52,nominal,N20,N,39.8,1,Possible fire
-2026-12-09,09:32,34.2926,-118.7959,0.75,nominal,N20,N,39.5,1,Possible fire
+2026-12-09,09:32,34.2897,-118.8009,0.52,nominal,N20,N,39.8,2,Possible fire
+2026-12-09,09:32,34.2926,-118.7959,0.75,nominal,N20,N,39.5,2,Possible fire
 2026-12-09,09:32,34.3365,-118.5202,1.87,nominal,N20,N,22.3,4,Persistent heat source (likely industrial)
 2026-12-09,09:32,34.4291,-118.6463,1.14,nominal,N20,N,37.4,3,Persistent heat source (likely industrial)
 2026-12-09,09:32,34.4328,-118.6455,1.15,nominal,N20,N,37.6,3,Persistent heat source (likely industrial)
 2026-12-09,09:32,34.6094,-117.3394,0.95,nominal,N20,N,108.7,3,Persistent heat source (likely industrial)
-2026-12-09,09:32,34.6212,-117.1011,1.33,nominal,N20,N,129.1,3,Persistent heat source (likely industrial)
-2026-12-09,09:32,34.6224,-117.1032,0.83,nominal,N20,N,129.0,3,Persistent heat source (likely industrial)
+2026-12-09,09:32,34.6212,-117.1011,1.33,nominal,N20,N,129.1,4,Persistent heat source (likely industrial)
+2026-12-09,09:32,34.6224,-117.1032,0.83,nominal,N20,N,129.0,4,Persistent heat source (likely industrial)
 2026-12-09,09:34,32.3979,-116.7465,0.40,nominal,N20,N,249.2,1,Possible fire
 2026-12-09,09:34,32.4525,-116.9610,1.08,nominal,N20,N,232.4,1,Possible fire
-2026-12-09,09:34,32.4531,-116.8131,1.76,nominal,N20,N,240.5,2,Possible fire
+2026-12-09,09:34,32.4531,-116.8131,1.76,nominal,N20,N,240.5,3,Persistent heat source (likely industrial)
 2026-12-09,09:34,32.4873,-116.7839,2.81,nominal,N20,N,239.2,2,Possible fire
 2026-12-09,09:34,32.5993,-117.0120,0.81,nominal,N20,N,216.3,2,Possible fire
-2026-12-09,09:34,32.8573,-117.0304,0.63,nominal,N20,N,192.7,2,Possible fire
+2026-12-09,09:34,32.8573,-117.0304,0.63,nominal,N20,N,192.7,1,Possible fire
 2026-12-09,09:34,32.8595,-117.1495,0.67,nominal,N20,N,185.5,3,Persistent heat source (likely industrial)
 2026-12-09,09:34,33.4924,-117.6195,0.95,nominal,N20,N,103.6,3,Persistent heat source (likely industrial)
 2026-12-09,09:34,33.6130,-117.8264,0.28,nominal,N20,N,80.8,4,Persistent heat source (likely industrial)
-2026-12-09,09:34,33.7747,-118.2171,0.95,nominal,N20,N,46.4,2,Possible fire
-2026-12-09,09:34,33.7772,-118.2374,0.69,nominal,N20,N,45.5,3,Persistent heat source (likely industrial)
-2026-12-09,09:34,33.7946,-117.4774,1.56,nominal,N20,N,94.1,4,Persistent heat source (likely industrial)
+2026-12-09,09:34,33.7747,-118.2171,0.95,nominal,N20,N,46.4,1,Persistent heat source (likely industrial)
+2026-12-09,09:34,33.7772,-118.2374,0.69,nominal,N20,N,45.5,2,Persistent heat source (likely industrial)
+2026-12-09,09:34,33.7946,-117.4774,1.56,nominal,N20,N,94.1,3,Persistent heat source (likely industrial)
 2026-12-09,09:34,33.8147,-118.2394,1.32,nominal,N20,N,41.5,4,Persistent heat source (likely industrial)
 2026-12-09,09:34,33.8190,-118.2438,1.40,nominal,N20,N,40.9,4,Persistent heat source (likely industrial)
-2026-12-09,09:34,33.8521,-118.3320,1.50,nominal,N20,N,35.3,3,Persistent heat source (likely industrial)
+2026-12-09,09:34,33.8521,-118.3320,1.50,nominal,N20,N,35.3,4,Persistent heat source (likely industrial)
 2026-12-09,09:34,33.9568,-117.1242,0.50,nominal,N20,N,119.3,1,Possible fire
-2026-12-09,09:34,34.0356,-117.5589,0.41,nominal,N20,N,78.3,2,Possible fire
-2026-12-09,09:34,34.0364,-117.5611,0.49,nominal,N20,N,78.1,2,Possible fire
-2026-12-09,09:34,34.0366,-118.1076,0.44,nominal,N20,N,30.1,2,Possible fire
+2026-12-09,09:34,34.0356,-117.5589,0.41,nominal,N20,N,78.3,1,Possible fire
+2026-12-09,09:34,34.0364,-117.5611,0.49,nominal,N20,N,78.1,1,Possible fire
+2026-12-09,09:34,34.0366,-118.1076,0.44,nominal,N20,N,30.1,1,Possible fire
 2026-12-09,20:53,32.3568,-115.0969,2.72,nominal,N20,D,366.7,1,Possible fire
 2026-12-09,20:53,32.4821,-116.9741,2.69,nominal,N20,D,229.0,1,Possible fire
 2026-12-09,20:53,32.4976,-115.1548,1.91,nominal,N20,D,353.5,1,Possible fire
@@ -111,6 +36,104 @@ date,time_utc,lat,lon,frp_mw,confidence,satellite,day_night,km_from_home,days_at
 2026-12-09,20:53,33.7248,-116.7215,2.45,nominal,N20,D,161.9,1,Possible fire
 2026-12-09,20:53,34.9520,-120.2990,3.32,nominal,N20,D,195.1,1,Possible fire
 2026-12-09,20:53,35.7281,-120.6279,3.13,nominal,N20,D,267.6,1,Possible fire
-2026-12-09,20:53,35.7315,-118.5403,4.26,nominal,N20,D,174.7,3,Possible fire
-2026-12-09,20:53,35.7342,-118.5454,2.48,nominal,N20,D,175.0,3,Possible fire
+2026-12-09,20:53,35.7315,-118.5403,4.26,nominal,N20,D,174.7,2,Possible fire
+2026-12-09,20:53,35.7342,-118.5454,2.48,nominal,N20,D,175.0,2,Possible fire
 2026-12-09,20:53,35.9735,-118.6932,2.34,nominal,N20,D,202.9,1,Possible fire
+2026-12-10,09:13,32.4524,-116.8159,2.99,nominal,N20,N,240.4,3,Persistent heat source (likely industrial)
+2026-12-10,09:13,32.4551,-116.8142,4.25,nominal,N20,N,240.3,3,Persistent heat source (likely industrial)
+2026-12-10,09:13,32.4567,-116.8153,1.00,nominal,N20,N,240.1,3,Persistent heat source (likely industrial)
+2026-12-10,09:13,32.4941,-116.8566,0.33,nominal,N20,N,234.4,1,Possible fire
+2026-12-10,09:13,32.5378,-114.9330,7.11,nominal,N20,N,368.9,1,Possible fire
+2026-12-10,09:13,32.5385,-114.9386,10.77,nominal,N20,N,368.4,1,Possible fire
+2026-12-10,09:13,32.5987,-117.0136,0.55,nominal,N20,N,216.3,2,Possible fire
+2026-12-10,09:13,32.8565,-117.1496,0.61,nominal,N20,N,185.7,3,Persistent heat source (likely industrial)
+2026-12-10,09:13,33.4942,-117.6207,0.70,nominal,N20,N,103.3,3,Persistent heat source (likely industrial)
+2026-12-10,09:13,33.4947,-117.6197,0.86,nominal,N20,N,103.4,3,Persistent heat source (likely industrial)
+2026-12-10,09:13,33.6144,-117.8242,0.98,nominal,N20,N,80.8,4,Persistent heat source (likely industrial)
+2026-12-10,09:13,33.6150,-117.8242,0.77,nominal,N20,N,80.7,4,Persistent heat source (likely industrial)
+2026-12-10,09:13,33.7158,-117.7121,1.38,nominal,N20,N,80.4,3,Persistent heat source (likely industrial)
+2026-12-10,09:13,33.7161,-117.7130,1.25,nominal,N20,N,80.3,3,Persistent heat source (likely industrial)
+2026-12-10,09:13,33.7958,-117.4752,1.28,nominal,N20,N,94.2,3,Persistent heat source (likely industrial)
+2026-12-10,09:13,33.8227,-118.2442,1.59,nominal,N20,N,40.5,4,Persistent heat source (likely industrial)
+2026-12-10,09:13,33.8542,-118.3326,1.53,nominal,N20,N,35.0,4,Persistent heat source (likely industrial)
+2026-12-10,09:13,34.0814,-117.4995,0.99,nominal,N20,N,83.0,2,Possible fire
+2026-12-10,09:13,34.1447,-117.4282,0.23,nominal,N20,N,89.0,3,Persistent heat source (likely industrial)
+2026-12-10,09:13,34.1520,-118.1951,1.14,nominal,N20,N,18.4,4,Persistent heat source (likely industrial)
+2026-12-10,09:13,34.3383,-118.5233,1.43,nominal,N20,N,22.6,4,Persistent heat source (likely industrial)
+2026-12-10,09:13,34.4293,-118.6468,1.59,nominal,N20,N,37.4,3,Persistent heat source (likely industrial)
+2026-12-10,09:13,34.4317,-118.6460,1.29,nominal,N20,N,37.6,3,Persistent heat source (likely industrial)
+2026-12-10,09:13,34.6089,-117.3394,1.31,nominal,N20,N,108.7,3,Persistent heat source (likely industrial)
+2026-12-10,09:13,34.6215,-117.1020,0.81,nominal,N20,N,129.0,4,Persistent heat source (likely industrial)
+2026-12-10,09:13,34.6233,-117.1021,1.10,nominal,N20,N,129.1,4,Persistent heat source (likely industrial)
+2026-12-10,10:53,33.8538,-118.3372,1.25,nominal,N20,N,35.0,4,Persistent heat source (likely industrial)
+2026-12-10,10:53,33.8540,-118.3379,1.51,nominal,N20,N,35.0,4,Persistent heat source (likely industrial)
+2026-12-10,10:53,34.1544,-118.1948,0.95,nominal,N20,N,18.5,4,Persistent heat source (likely industrial)
+2026-12-10,10:53,34.3364,-118.5236,0.73,nominal,N20,N,22.4,4,Persistent heat source (likely industrial)
+2026-12-10,10:53,34.3385,-118.5229,1.16,nominal,N20,N,22.6,4,Persistent heat source (likely industrial)
+2026-12-10,20:31,32.4476,-116.9420,3.79,nominal,N20,D,233.9,1,Possible fire
+2026-12-10,20:31,32.4481,-116.9427,2.46,nominal,N20,D,233.8,1,Possible fire
+2026-12-10,20:31,32.4490,-116.9385,2.46,nominal,N20,D,233.9,1,Possible fire
+2026-12-10,20:31,32.4531,-116.8134,1.86,low,N20,D,240.5,3,Persistent heat source (likely industrial)
+2026-12-10,20:31,32.4619,-116.6864,1.46,nominal,N20,D,247.1,2,Possible fire
+2026-12-10,20:31,32.5278,-116.7803,2.92,nominal,N20,D,235.9,1,Possible fire
+2026-12-10,20:33,35.5326,-115.4531,1.52,nominal,N20,D,308.5,3,Persistent heat source (likely industrial)
+2026-12-10,20:33,35.5556,-115.4700,2.07,nominal,N20,D,308.4,3,Persistent heat source (likely industrial)
+2026-12-10,20:33,35.6372,-120.3823,6.06,nominal,N20,D,244.2,1,Possible fire
+2026-12-10,20:33,35.7336,-118.5499,3.43,nominal,N20,D,175.0,2,Possible fire
+2026-12-11,08:56,32.4053,-114.7657,0.50,nominal,N20,N,390.0,1,Possible fire
+2026-12-11,08:56,32.5641,-116.6359,0.94,nominal,N20,N,241.6,1,Possible fire
+2026-12-11,08:56,32.8585,-117.1511,0.34,nominal,N20,N,185.5,3,Persistent heat source (likely industrial)
+2026-12-11,08:56,33.7185,-117.7147,0.65,nominal,N20,N,80.0,3,Persistent heat source (likely industrial)
+2026-12-11,08:56,33.7811,-118.2427,0.89,nominal,N20,N,44.9,2,Persistent heat source (likely industrial)
+2026-12-11,08:56,33.7925,-117.4794,0.86,nominal,N20,N,94.0,3,Persistent heat source (likely industrial)
+2026-12-11,08:56,33.8542,-118.3362,1.77,nominal,N20,N,35.0,4,Persistent heat source (likely industrial)
+2026-12-11,08:56,34.0784,-117.5036,0.70,nominal,N20,N,82.6,2,Possible fire
+2026-12-11,08:56,34.1212,-117.3412,0.88,nominal,N20,N,97.1,1,Possible fire
+2026-12-11,08:56,34.1237,-117.3416,0.85,nominal,N20,N,97.1,1,Possible fire
+2026-12-11,08:56,34.1551,-118.1969,0.44,nominal,N20,N,18.3,4,Persistent heat source (likely industrial)
+2026-12-11,08:56,34.2940,-118.8065,0.48,nominal,N20,N,40.5,2,Possible fire
+2026-12-11,10:36,32.4548,-116.8160,0.44,nominal,N20,N,240.2,3,Persistent heat source (likely industrial)
+2026-12-11,10:36,32.4861,-116.7877,2.76,nominal,N20,N,239.1,2,Possible fire
+2026-12-11,10:36,32.5157,-115.2128,1.06,nominal,N20,N,347.9,1,Possible fire
+2026-12-11,10:36,32.5202,-115.2091,1.18,nominal,N20,N,347.9,1,Possible fire
+2026-12-11,10:36,33.6129,-117.8252,0.21,nominal,N20,N,80.8,4,Persistent heat source (likely industrial)
+2026-12-11,10:36,33.7156,-117.7115,0.78,nominal,N20,N,80.5,3,Persistent heat source (likely industrial)
+2026-12-11,10:36,33.7785,-118.2393,0.66,nominal,N20,N,45.3,2,Persistent heat source (likely industrial)
+2026-12-11,10:36,33.7949,-117.4772,0.64,nominal,N20,N,94.1,3,Persistent heat source (likely industrial)
+2026-12-11,10:36,33.8138,-118.2401,1.38,nominal,N20,N,41.6,4,Persistent heat source (likely industrial)
+2026-12-11,10:36,33.8145,-118.2406,1.52,nominal,N20,N,41.5,4,Persistent heat source (likely industrial)
+2026-12-11,10:36,33.8213,-118.2466,1.12,nominal,N20,N,40.6,4,Persistent heat source (likely industrial)
+2026-12-11,10:36,33.8556,-118.3349,1.39,nominal,N20,N,34.8,4,Persistent heat source (likely industrial)
+2026-12-11,10:36,34.1536,-118.1939,0.96,nominal,N20,N,18.5,4,Persistent heat source (likely industrial)
+2026-12-11,10:36,34.1549,-118.1952,1.06,nominal,N20,N,18.4,4,Persistent heat source (likely industrial)
+2026-12-11,10:36,34.2914,-118.8032,0.89,nominal,N20,N,40.1,2,Possible fire
+2026-12-11,10:36,34.3345,-118.5196,1.19,nominal,N20,N,22.1,4,Persistent heat source (likely industrial)
+2026-12-11,10:36,34.3363,-118.5187,1.00,nominal,N20,N,22.2,4,Persistent heat source (likely industrial)
+2026-12-11,10:36,34.6085,-117.3364,0.99,nominal,N20,N,108.9,3,Persistent heat source (likely industrial)
+2026-12-11,10:36,34.6243,-117.1019,1.27,nominal,N20,N,129.2,4,Persistent heat source (likely industrial)
+2026-12-11,20:14,32.4534,-116.8118,2.09,nominal,N20,D,240.5,3,Persistent heat source (likely industrial)
+2026-12-11,20:14,32.4616,-116.6882,2.63,nominal,N20,D,247.0,2,Possible fire
+2026-12-11,20:14,32.5081,-116.7675,1.61,nominal,N20,D,238.3,1,Possible fire
+2026-12-11,20:14,32.5089,-116.7681,1.87,nominal,N20,D,238.2,1,Possible fire
+2026-12-11,20:14,35.5327,-115.4537,4.97,nominal,N20,D,308.5,3,Persistent heat source (likely industrial)
+2026-12-11,20:14,35.5738,-115.4850,2.45,nominal,N20,D,308.2,2,Persistent heat source (likely industrial)
+2026-12-11,21:57,35.5519,-115.4631,5.23,nominal,N20,D,308.8,3,Persistent heat source (likely industrial)
+2026-12-12,10:15,32.6073,-115.4462,0.41,nominal,N20,N,323.9,1,Possible fire
+2026-12-12,10:15,33.4914,-117.6168,0.57,nominal,N20,N,103.8,3,Persistent heat source (likely industrial)
+2026-12-12,10:15,33.4922,-117.6184,0.61,nominal,N20,N,103.6,3,Persistent heat source (likely industrial)
+2026-12-12,10:15,33.6158,-117.8243,0.81,nominal,N20,N,80.6,4,Persistent heat source (likely industrial)
+2026-12-12,10:15,33.7157,-117.7121,0.82,nominal,N20,N,80.4,3,Persistent heat source (likely industrial)
+2026-12-12,10:15,33.8222,-118.2424,1.47,nominal,N20,N,40.6,4,Persistent heat source (likely industrial)
+2026-12-12,10:15,33.8545,-118.3312,0.81,nominal,N20,N,35.0,4,Persistent heat source (likely industrial)
+2026-12-12,10:15,34.1417,-117.4284,0.73,nominal,N20,N,89.0,3,Persistent heat source (likely industrial)
+2026-12-12,10:15,34.1523,-118.1945,1.27,nominal,N20,N,18.5,4,Persistent heat source (likely industrial)
+2026-12-12,10:15,34.3371,-118.5219,1.94,nominal,N20,N,22.4,4,Persistent heat source (likely industrial)
+2026-12-12,10:15,34.4305,-118.6435,0.81,nominal,N20,N,37.3,3,Persistent heat source (likely industrial)
+2026-12-12,10:15,34.6228,-117.1032,1.88,nominal,N20,N,129.0,4,Persistent heat source (likely industrial)
+2026-12-12,19:55,35.5335,-115.4513,3.16,nominal,N20,D,308.7,3,Persistent heat source (likely industrial)
+2026-12-12,19:55,35.5537,-115.4699,4.86,nominal,N20,D,308.3,3,Persistent heat source (likely industrial)
+2026-12-12,19:55,35.5752,-115.4833,4.32,nominal,N20,D,308.4,2,Persistent heat source (likely industrial)
+2026-12-12,21:35,34.7323,-120.2331,3.66,nominal,N20,D,180.0,1,Possible fire
+2026-12-12,21:35,35.1714,-120.7615,3.58,nominal,N20,D,243.6,1,Possible fire
+2026-12-12,21:35,35.1736,-120.7651,9.86,nominal,N20,D,244.0,1,Possible fire
+2026-12-12,21:35,35.5552,-115.4662,3.93,nominal,N20,D,308.7,3,Persistent heat source (likely industrial)

@@ -1,4 +1,44 @@
 time_utc,magnitude,lat,lon,depth_km,place,tsunami_flag,pager_alert,significance,id
+2026-12-13 01:51,4.9,-6.38,143.55,10,"28 km SSW of Mendi, Papua New Guinea",0,,369,us7000u5xn
+2026-12-13 01:15,5,21.78,143.99,150,Mariana Islands region,0,,385,us7000u5xh
+2026-12-13 00:32,4.5,-21.15,-68.6,138,"36 km WNW of Ollagüe, Chile",0,,312,us7000u5x9
+2026-12-12 21:52,5.3,-25.31,179.79,514,south of the Fiji Islands,0,,432,us7000u5ws
+2026-12-12 21:22,4.8,52.34,-170.53,49,"131 km WSW of Nikolski, Alaska",0,,354,us7000u5wn
+2026-12-12 20:37,4.9,-6.42,155.12,125,"41 km WSW of Panguna, Papua New Guinea",0,,369,us7000u5wj
+2026-12-12 19:38,4.5,-1.17,138.68,10,"268 km NW of Abepura, Indonesia",0,,312,us7000u5wd
+2026-12-12 16:57,4.6,43.32,146.82,51,"54 km S of Shikotan, Russia",0,,326,us7000u5vw
+2026-12-12 16:47,4.5,-59.02,148.75,10,west of Macquarie Island,0,,312,us7000u5wg
+2026-12-12 16:16,4.5,-6.95,126.96,389,"173 km N of Lospalos, Timor Leste",0,,312,us7000u5vq
+2026-12-12 15:35,4.9,-19.63,-176.24,272,"196 km NNW of Houma, Tonga",0,,369,us7000u5vj
+2026-12-12 14:02,4.8,58.91,-31.22,10,Reykjanes Ridge,0,,354,us7000u5v3
+2026-12-12 13:44,4.8,58.86,-30.89,10,Reykjanes Ridge,0,,354,us7000u5uz
+2026-12-12 13:09,5.1,58.96,-30.95,10,Reykjanes Ridge,0,,400,us7000u5ur
+2026-12-12 11:20,5.4,2.8,126.57,51,"199 km NW of Tobelo, Indonesia",0,green,449,us7000u5ua
+2026-12-12 11:17,5.2,-10.85,41.44,10,"129 km ENE of Mocímboa, Mozambique",0,,416,us7000u5u9
+2026-12-12 09:27,4.9,5.52,125.5,207,"12 km ESE of Bukid, Philippines",0,,369,us7000u5u2
+2026-12-12 08:17,4.6,2.71,126.72,47,"179 km NW of Tobelo, Indonesia",0,,326,us7000u5tm
+2026-12-12 07:59,4.8,15.84,-94.06,82,"29 km SW of San Luqueño, Mexico",0,,354,us7000u5th
+2026-12-12 07:01,4.7,39.53,49.36,38,"16 km NE of Severo-Vostotchnyi Bank, Azerbaijan",0,,340,us7000u5ta
+2026-12-12 03:25,4.6,-9.71,107.96,10,"247 km SSW of Cilacap, Indonesia",0,,326,us7000u5sj
+2026-12-12 01:20,5,2.74,126.76,35,"178 km NW of Tobelo, Indonesia",0,,385,us7000u5s0
+2026-12-11 19:02,4.7,-20.85,169.23,35,"145 km S of Isangel, Vanuatu",0,,340,us7000u5p8
+2026-12-11 16:24,4.9,4.37,125.83,89,"120 km SSE of Sarangani, Philippines",0,,369,us7000u5m4
+2026-12-11 15:53,5,37.24,142.19,30,"104 km E of Tomioka, Japan",0,,385,us7000u5ly
+2026-12-11 13:20,5.1,51.63,179.94,10,"238 km W of Adak, Alaska",1,,400,us7000u5lg
+2026-12-11 12:58,5,41.66,142,89,"77 km ENE of Mutsu, Japan",0,,385,us7000u5ld
+2026-12-11 07:40,4.8,38.49,142.05,56,"53 km E of Onagawa Chō, Japan",0,,354,us7000u5k4
+2026-12-11 05:46,4.8,28.47,94.53,10,"16 km ESE of Shi Yomi, India",0,,354,us7000u5je
+2026-12-11 05:00,5.2,65.23,-149.4,5,"8 km NNW of Minto, Alaska",0,green,956,aka2026yltogv
+2026-12-11 03:11,4.6,-23.86,179.38,602,south of the Fiji Islands,0,,326,us7000u5im
+2026-12-11 02:17,5,-7.04,155.35,35,"81 km S of Panguna, Papua New Guinea",0,,385,us7000u5ic
+2026-12-11 01:44,4.5,46.23,153.21,10,Kuril Islands,0,,312,us7000u5i7
+2026-12-10 21:21,4.6,10.7,-66.69,10,"19 km ENE of Caraballeda, Venezuela",0,,372,us6000uhkr
+2026-12-10 18:01,4.7,33.82,82.42,10,"296 km S of Aqqan, China",0,,340,us6000uhj2
+2026-12-10 16:56,4.7,-24,-66.68,192,"44 km WNW of San Antonio de los Cobres, Argentina",0,,340,us6000uhhs
+2026-12-10 16:22,5.1,-7.96,130.29,10,"Pulau Pulau Tanimbar, Indonesia",0,,400,us6000uhhj
+2026-12-10 13:16,4.9,-3.37,-77.59,10,"110 km E of Gualaquiza, Ecuador",0,,369,us6000uhgr
+2026-12-10 11:04,4.5,-18.9,-178.08,505,"289 km ESE of Levuka, Fiji",0,,312,us6000uhgd
+2026-12-10 07:39,4.9,51.57,176.53,10,"269 km ESE of Attu Station, Alaska",0,,369,us6000uhf7
 2026-12-10 05:09,4.9,-13.82,165.37,10,"227 km NW of Port-Olry, Vanuatu",0,,369,us6000uhet
 2026-12-10 02:07,5.1,-15.49,-174.83,273,"121 km WNW of Hihifo, Tonga",0,,400,us6000uhe5
 2026-12-10 00:17,4.5,35.4,23.74,10,"12 km SE of Kíssamos, Greece",0,,312,us6000uhdn
@@ -18,8 +58,9 @@ time_utc,magnitude,lat,lon,depth_km,place,tsunami_flag,pager_alert,significance,
 2026-12-09 11:07,5.3,3.82,122.91,544,"268 km SSE of Tabiauan, Philippines",0,,432,us6000uh77
 2026-12-09 09:54,4.6,-6.07,131.43,35,"154 km WSW of Tual, Indonesia",0,,326,us6000uh70
 2026-12-09 09:08,5.1,-6.93,146.9,24,"25 km SSW of Lae, Papua New Guinea",0,,400,us6000uh6v
+2026-12-09 07:08,4.5,50.36,90.6,10,"11 km E of Mugur-Aksy, Russia",0,,312,us6000uh6e
 2026-12-09 04:04,4.6,10.95,-62.37,108,"42 km NNW of Güiria, Venezuela",0,,326,us6000uh5u
-2026-12-08 22:13,5.4,51.48,176.45,10,"270 km SE of Attu Station, Alaska",0,green,449,us6000uh2w
+2026-12-08 22:13,5.1,51.49,176.45,10,"269 km SE of Attu Station, Alaska",0,green,400,us6000uh2w
 2026-12-08 20:51,4.7,-2.71,68.66,10,Carlsberg Ridge,0,,340,us6000uh2x
 2026-12-08 20:10,4.6,0.06,123.64,159,"82 km SE of Gorontalo, Indonesia",0,,326,us6000uh1e
 2026-12-08 14:06,4.5,49.34,155.95,51,"148 km S of Severo-Kuril’sk, Russia",0,,312,us6000ugz7
@@ -44,7 +85,7 @@ time_utc,magnitude,lat,lon,depth_km,place,tsunami_flag,pager_alert,significance,
 2026-12-07 04:09,4.8,-11.62,166.2,35,"108 km SSE of Lata, Solomon Islands",0,,354,us6000ug7p
 2026-12-07 03:00,4.9,-18.02,-178.32,571,"249 km E of Levuka, Fiji",0,,369,us6000ug7h
 2026-12-07 01:08,5,15.7,-91.88,223,"6 km WNW of Santa Ana Huista, Guatemala",0,,385,us6000ug75
-2026-12-06 22:22,4.6,13.6,125.61,10,"120 km NNE of Cabodiongan, Philippines",0,,326,us6000ug6b
+2026-12-06 22:22,4.6,13.58,125.66,10,"120 km NNE of Cabodiongan, Philippines",0,,326,us6000ug6b
 2026-12-06 19:50,4.8,52.27,158.63,76,"75 km SSE of Vilyuchinsk, Russia",0,,354,us6000ug5g
 2026-12-06 19:26,4.9,43.22,90.66,10,"123 km ENE of Turpan, China",0,,369,us6000ug59
 2026-12-06 18:31,5,2.13,-99.14,10,west of the Galapagos Islands,0,,385,us6000ug4w
@@ -58,8 +99,8 @@ time_utc,magnitude,lat,lon,depth_km,place,tsunami_flag,pager_alert,significance,
 2026-12-06 11:40,4.8,-9.71,154.47,10,D'Entrecasteaux Islands region,0,,354,us6000ug3f
 2026-12-06 10:00,4.8,-21.8,-179.81,588,Fiji region,0,,354,us6000ug3a
 2026-12-06 09:12,4.6,-9.86,154.84,10,"293 km SW of Gizo, Solomon Islands",0,,326,us6000ug36
-2026-12-06 07:15,4.5,-7.56,126.42,14,"101 km N of Baukau, Timor Leste",0,,312,us6000ug2p
-2026-12-06 06:03,5.6,-6.13,113.08,589,"108 km NNE of Bangkalan, Indonesia",0,green,482,us6000ug1q
+2026-12-06 07:15,4.5,-7.59,126.37,10,"98 km N of Baukau, Timor Leste",0,,312,us6000ug2p
+2026-12-06 06:03,5.6,-6.08,113.08,574,"112 km NNE of Bangkalan, Indonesia",0,green,482,us6000ug1q
 2026-12-05 22:23,4.5,-0.02,123.75,123,"92 km SW of Modisi, Indonesia",0,,312,us6000ug08
 2026-12-05 21:55,4.7,-8.01,-75.46,10,"88 km NW of Campo Verde, Peru",0,,340,us6000ug04
 2026-12-05 20:28,4.6,29.31,129.99,74,"103 km NNE of Tatsugō, Japan",0,,326,us6000ufzl
@@ -67,10 +108,12 @@ time_utc,magnitude,lat,lon,depth_km,place,tsunami_flag,pager_alert,significance,
 2026-12-05 15:45,4.5,54.05,159.27,132,"83 km SSE of Mil’kovo, Russia",0,,312,us6000ufxr
 2026-12-05 13:55,4.9,50.96,157.58,56,"96 km SE of Ozernovskiy, Russia",0,,369,us6000ufxa
 2026-12-05 13:06,4.8,3.42,126.27,10,"237 km SSE of Sarangani, Philippines",0,,354,us6000ufx6
-2026-12-05 12:46,4.6,-21.61,-70.07,70,"55 km NNE of Tocopilla, Chile",0,,326,us6000ufx5
-2026-12-05 10:40,4.7,15.86,-94.86,50,"40 km SSE of San Mateo del Mar, Mexico",0,,340,us6000ufwu
-2026-12-05 09:17,4.7,-58.02,-26.13,116,South Sandwich Islands region,0,,340,us6000ufwp
-2026-12-05 09:12,4.5,-1.72,-78.17,151,"23 km W of Palora, Ecuador",0,,312,us6000ufwi
+2026-12-05 12:46,4.6,-21.6,-70.06,76,"55 km NNE of Tocopilla, Chile",0,,326,us6000ufx5
+2026-12-05 10:40,4.7,15.9,-94.89,51,"35 km SSE of San Mateo del Mar, Mexico",0,,340,us6000ufwu
+2026-12-05 10:23,4.6,-59.38,-24.52,10,South Sandwich Islands region,0,,326,us7000u5mg
+2026-12-05 09:17,4.7,-58.02,-25.85,107,South Sandwich Islands region,0,,340,us6000ufwp
+2026-12-05 09:12,4.5,-1.73,-78.13,150,"18 km W of Palora, Ecuador",0,,312,us6000ufwi
+2026-12-05 09:03,4.5,6.33,126.23,70,"6 km SE of Pondaguitan, Philippines",0,,312,us6000ufwh
 2026-12-05 07:12,4.5,49.49,156.1,35,"131 km S of Severo-Kuril’sk, Russia",0,,312,us6000ufw1
 2026-12-05 05:49,6.1,-56.09,-124.37,10,southern East Pacific Rise,0,green,572,us6000ufvn
 2026-12-05 04:15,4.9,-20.17,-173.72,10,"77 km ESE of Pangai, Tonga",0,,369,us6000ufuz
@@ -95,7 +138,8 @@ time_utc,magnitude,lat,lon,depth_km,place,tsunami_flag,pager_alert,significance,
 2026-12-03 11:32,5.3,-8.31,121.42,10,"64 km NNW of Ende, Indonesia",0,,432,us6000ufaj
 2026-12-03 10:59,5.7,51.16,179.76,18,"262 km WSW of Adak, Alaska",1,green,500,us6000ufaf
 2026-12-03 09:41,4.8,14.19,-93.68,10,"147 km WSW of Puerto Madero, Mexico",0,,354,us6000ufa4
-2026-12-03 08:54,4.9,21.37,145.32,63,Mariana Islands region,0,,369,us6000ufa2
+2026-12-03 08:54,4.9,21.39,145.37,52,Mariana Islands region,0,,369,us6000ufa2
+2026-12-03 07:10,4.5,-6.66,155,33,"65 km SW of Panguna, Papua New Guinea",0,,312,us6000uh9r
 2026-12-03 02:57,5.6,-35.73,-102.7,10,southeast of Easter Island,0,green,482,us6000uf91
 2026-12-03 02:21,4.9,-20.64,149.35,10,"48 km NNE of Eimeo, Australia",0,,381,us6000uf8t
 2026-12-02 23:47,4.5,-32.99,-179.78,106,south of the Kermadec Islands,0,,312,us6000uf7v
@@ -148,14 +192,14 @@ time_utc,magnitude,lat,lon,depth_km,place,tsunami_flag,pager_alert,significance,
 2026-11-30 15:50,4.7,14.18,-91.58,84,"26 km WSW of Tiquisate, Guatemala",0,,342,us6000uej0
 2026-11-30 15:30,4.5,51.6,176.88,10,"287 km ESE of Attu Station, Alaska",0,,312,us6000ueix
 2026-11-30 15:16,4.7,-41.8,-71.36,212,"22 km NE of El Bolsón, Argentina",0,,340,us6000ueit
-2026-11-30 13:36,6.8,16.48,-93.6,139,"4 km ESE of Nueva Palestina, Mexico",1,green,805,us6000uei4
-2026-11-30 13:11,4.5,51.72,176.75,10,"273 km ESE of Attu Station, Alaska",0,,312,us6000uei5
-2026-11-30 13:00,5,52.18,177.1,10,"275 km ESE of Attu Station, Alaska",0,green,385,us6000uei0
-2026-11-30 12:53,5.2,51.75,176.58,10,"261 km ESE of Attu Station, Alaska",0,green,416,us6000uehy
-2026-11-30 10:47,4.6,51.84,176.28,10,"238 km ESE of Attu Station, Alaska",0,,326,us6000uehp
+2026-11-30 13:35,6.8,16.47,-93.63,127,"3 km S of Nueva Palestina, Mexico",1,green,805,us6000uei4
+2026-11-30 13:11,4.5,51.78,176.74,10,"269 km ESE of Attu Station, Alaska",0,,312,us6000uei5
+2026-11-30 12:59,5,52.11,177.1,10,"278 km ESE of Attu Station, Alaska",0,green,385,us6000uei0
+2026-11-30 12:53,5.2,51.75,176.78,10,"273 km ESE of Attu Station, Alaska",0,green,416,us6000uehy
+2026-11-30 10:47,4.5,51.81,176.11,10,"230 km ESE of Attu Station, Alaska",0,,312,us6000uehp
 2026-11-30 10:36,4.5,53.75,157.96,191,"68 km NNW of Yelizovo, Russia",0,,312,us6000uehm
-2026-11-30 10:33,5.3,23.8,-46.35,10,northern Mid-Atlantic Ridge,0,,432,us6000uehk
-2026-11-30 10:32,5,-19.05,169.59,295,"63 km NNE of Isangel, Vanuatu",0,,385,us6000uehf
+2026-11-30 10:33,5.3,23.95,-46.33,10,northern Mid-Atlantic Ridge,0,,432,us6000uehk
+2026-11-30 10:32,4.8,-18.97,169.6,293,"71 km NNE of Isangel, Vanuatu",0,,354,us6000uehf
 2026-11-30 07:49,4.6,-44.47,168.27,10,"64 km NNW of Arthurs Point, New Zealand",0,,326,us6000uegm
 2026-11-30 07:45,4.6,51.96,176.95,10,"274 km ESE of Attu Station, Alaska",0,,326,us6000uegn
 2026-11-30 07:12,5.2,-28.12,-178.13,93,Kermadec Islands region,0,,416,us6000uegc
@@ -175,6 +219,7 @@ time_utc,magnitude,lat,lon,depth_km,place,tsunami_flag,pager_alert,significance,
 2026-11-30 03:16,4.7,51.91,177.42,12,"Rat Islands, Aleutian Islands, Alaska",0,,340,us6000uelm
 2026-11-30 03:12,6,51.92,177.13,10,"287 km ESE of Attu Station, Alaska",0,green,554,us6000uee7
 2026-11-30 03:07,7.4,51.77,177.15,10,"295 km ESE of Attu Station, Alaska",1,green,852,us6000uee5
+2026-11-30 02:49,4.7,2.73,126.66,49,"186 km NW of Tobelo, Indonesia",0,,340,us6000ugr9
 2026-11-30 02:48,5.1,35.6,76.53,38,"78 km NNW of Thang, India",0,,400,us6000uee1
 2026-11-29 21:48,5,-7.58,-13.53,10,"104 km ENE of Georgetown, Saint Helena",0,,385,us6000ued7
 2026-11-29 20:29,5.2,-12.84,166.34,10,"173 km NW of Sola, Vanuatu",0,,416,us6000uecw
@@ -191,12 +236,12 @@ time_utc,magnitude,lat,lon,depth_km,place,tsunami_flag,pager_alert,significance,
 2026-11-29 04:17,5,26.34,127.34,38,"36 km WNW of Naha, Japan",0,,386,us6000ue97
 2026-11-29 04:14,5.1,-16.77,167.18,10,"78 km SSW of Lakatoro, Vanuatu",0,,400,us6000ue96
 2026-11-29 02:27,5.1,-35.96,178.41,10,"182 km N of Hicks Bay, New Zealand",0,,400,us6000ue8s
-2026-11-29 01:30,5.4,2.73,126.85,35,"170 km NW of Tobelo, Indonesia",0,green,449,us6000ue8i
-2026-11-29 01:04,4.5,2.81,126.99,35,"164 km NW of Tobelo, Indonesia",0,,312,us6000ue8e
+2026-11-29 01:30,5.4,2.78,126.74,35,"183 km NW of Tobelo, Indonesia",0,green,449,us6000ue8i
+2026-11-29 01:04,4.5,2.65,126.99,35,"152 km NW of Tobelo, Indonesia",0,,312,us6000ue8e
 2026-11-28 23:31,4.8,-13.88,169.45,10,"204 km E of Sola, Vanuatu",0,,354,us6000ue7w
-2026-11-28 21:14,5.1,2.79,126.65,31,"191 km NW of Tobelo, Indonesia",0,,400,us6000ue77
-2026-11-28 21:12,5,2.88,126.93,36,"174 km NW of Tobelo, Indonesia",0,,385,us6000ue76
-2026-11-28 21:03,5.2,2.86,126.96,34,"171 km NW of Tobelo, Indonesia",0,,416,us6000ue72
+2026-11-28 21:14,5.2,2.85,126.78,27,"184 km NW of Tobelo, Indonesia",0,,416,us6000ue77
+2026-11-28 21:12,5.1,2.88,126.93,23,"174 km NW of Tobelo, Indonesia",0,,400,us6000ue76
+2026-11-28 21:03,5.2,2.92,126.94,35,"177 km NW of Tobelo, Indonesia",0,,416,us6000ue72
 2026-11-28 20:20,4.5,-3.68,128.27,91,"10 km ENE of Ambon, Indonesia",0,,312,us6000ue6v
 2026-11-28 20:13,5.1,59.63,-129.14,10,"53 km SSW of Watson Lake, Canada",0,green,400,us6000ue6n
 2026-11-28 19:41,4.5,33.85,-118.47,13,"7 km WSW of Manhattan Beach, CA",1,green,872,ci41581512
@@ -207,22 +252,22 @@ time_utc,magnitude,lat,lon,depth_km,place,tsunami_flag,pager_alert,significance,
 2026-11-28 13:15,6.7,53.7,157.99,191,"62 km NNW of Yelizovo, Russia",1,green,691,us6000ue3p
 2026-11-28 11:07,4.7,1.34,127.94,155,"43 km S of Tobelo, Indonesia",0,,340,us6000ue3f
 2026-11-28 09:16,4.6,-18.49,-172.7,10,"136 km E of Neiafu, Tonga",0,,326,us6000ue32
-2026-11-28 08:30,4.5,4.8,94.16,34,"154 km WSW of Banda Aceh, Indonesia",0,,312,us6000ue2z
-2026-11-28 02:55,4.6,-18.95,-70.29,79,"26 km NNW of Cuya, Chile",0,,326,us6000ue1k
-2026-11-28 02:25,5.2,-24.3,-67.24,175,"93 km W of San Antonio de los Cobres, Argentina",0,,416,us6000ue1h
-2026-11-28 01:36,4.7,2.27,125.97,55,"130 km NE of Bitung, Indonesia",0,,340,us6000ue1d
+2026-11-28 08:30,4.5,4.91,94.3,37,"134 km WSW of Banda Aceh, Indonesia",0,,312,us6000ue2z
+2026-11-28 02:55,4.6,-18.94,-70.3,80,"27 km NNW of Cuya, Chile",0,,326,us6000ue1k
+2026-11-28 02:25,5.2,-24.31,-67.14,170,"83 km W of San Antonio de los Cobres, Argentina",0,,416,us6000ue1h
+2026-11-28 01:36,4.6,2.29,126.04,80,"137 km NE of Bitung, Indonesia",0,,326,us6000ue1d
 2026-11-28 01:17,5.1,22.26,101.73,10,"74 km NNW of Phôngsali, Laos",0,,401,us6000ue1b
 2026-11-28 01:08,4.8,-36.05,178.41,10,"172 km N of Hicks Bay, New Zealand",0,,354,us6000ue1a
-2026-11-27 21:47,4.5,31.15,140.33,10,"Izu Islands, Japan region",0,,312,us6000ue0a
+2026-11-27 21:47,4.5,31.2,140.3,10,"Izu Islands, Japan region",0,,312,us6000ue0a
 2026-11-27 12:48,4.5,-18.33,-175.18,272,"131 km WNW of Neiafu, Tonga",0,,312,us6000udwh
 2026-11-27 11:02,4.8,51.39,159.37,35,"183 km SSE of Vilyuchinsk, Russia",0,,354,us6000udw4
 2026-11-27 04:44,5,-44.57,-79.76,10,"Off the coast of Aisen, Chile",0,,385,us6000udua
 2026-11-27 04:17,4.6,2.04,126.65,43,"155 km WNW of Tobelo, Indonesia",0,,326,us6000udu6
 2026-11-27 02:13,5,-14.63,167.86,9,"89 km SSE of Sola, Vanuatu",0,,385,us6000udtu
-2026-11-27 00:07,5.1,-9.58,161.24,74,"107 km SSE of Auki, Solomon Islands",0,,400,us6000udt9
-2026-11-26 19:33,5.1,28.37,141.26,85,"Bonin Islands, Japan region",0,,400,us6000udry
-2026-11-26 16:18,4.5,4.66,125.91,173,"95 km SSE of Sarangani, Philippines",0,,312,us6000udqa
-2026-11-26 15:26,5.7,19.81,-109.3,10,Revilla Gigedo Islands region,0,green,500,us6000udq5
+2026-11-27 00:07,5.1,-9.65,161.18,66,"111 km SSE of Auki, Solomon Islands",0,,400,us6000udt9
+2026-11-26 19:33,5.1,28.23,141.15,84,"Bonin Islands, Japan region",0,,400,us6000udry
+2026-11-26 16:18,4.5,4.63,125.8,167,"93 km SSE of Sarangani, Philippines",0,,312,us6000udqa
+2026-11-26 15:26,5.7,19.8,-109.37,10,Revilla Gigedo Islands region,0,green,500,us6000udq5
 2026-11-26 09:22,5.2,-20.54,-177.76,494,"265 km WNW of Houma, Tonga",0,,416,us6000udmc
 2026-11-26 09:08,5.5,-10.56,117.2,15,"204 km S of Taliwang, Indonesia",0,green,465,us6000udm8
 2026-11-26 09:00,4.8,-10.77,117.1,10,"225 km S of Taliwang, Indonesia",0,,354,us6000udm5
@@ -253,7 +298,7 @@ time_utc,magnitude,lat,lon,depth_km,place,tsunami_flag,pager_alert,significance,
 2026-11-24 00:34,4.7,-62.62,-158.2,10,Pacific-Antarctic Ridge,0,,340,us6000ueu8
 2026-11-24 00:15,4.6,1.69,127.41,135,"66 km W of Tobelo, Indonesia",0,,326,us6000ud35
 2026-11-23 21:25,4.6,12.25,144.09,35,"128 km SSW of Merizo Village, Guam",0,,326,us6000ud2y
-2026-11-23 15:10,4.7,-57.31,-25.88,103,South Sandwich Islands region,0,,340,us6000ucz2
+2026-11-23 15:10,4.7,-57.35,-25.98,105,South Sandwich Islands region,0,,340,us6000ucz2
 2026-11-23 11:24,4.8,1.41,132.07,10,"206 km SSE of Tobi Village, Palau",0,,354,us6000ucyd
 2026-11-23 10:39,4.6,-6.76,147.65,64,"30 km SW of Finschhafen, Papua New Guinea",0,,326,us6000ucy7
 2026-11-23 10:39,4.7,49.78,131.6,10,"49 km SW of Tyrma, Russia",0,,341,us6000ucy6
@@ -276,7 +321,8 @@ time_utc,magnitude,lat,lon,depth_km,place,tsunami_flag,pager_alert,significance,
 2026-11-22 20:59,4.5,-22.08,-178.18,382,south of the Fiji Islands,0,,312,us6000ucu8
 2026-11-22 20:54,4.7,-19.64,169.06,115,"25 km WSW of Isangel, Vanuatu",0,,340,us6000ucu7
 2026-11-22 18:03,4.6,-24.83,179.66,534,south of the Fiji Islands,0,,326,us6000uctj
-2026-11-22 15:05,4.6,28.78,56.81,10,"55 km S of Kūh Sefīd, Iran",0,,326,us6000uct0
+2026-11-22 15:05,4.6,28.77,56.74,10,"55 km S of Kūh Sefīd, Iran",0,,326,us6000uct0
+2026-11-22 13:43,4.5,41.87,82.65,10,"28 km NW of Kuqa, China",0,,312,us6000ucsl
 2026-11-22 10:46,4.9,-24.42,-176.32,62,south of the Fiji Islands,0,,369,us6000ucs1
 2026-11-22 09:08,5,43.42,87.98,10,"52 km SE of Ürümqi, China",0,,385,us6000ucrp
 2026-11-22 07:54,5.4,3.07,126.49,41,"225 km NW of Tobelo, Indonesia",0,green,449,us6000ucrb
@@ -303,7 +349,6 @@ time_utc,magnitude,lat,lon,depth_km,place,tsunami_flag,pager_alert,significance,
 2026-11-21 00:09,6.7,-10.89,-75.96,125,"7 km ENE of Carhuamayo, Peru",1,green,775,us6000ucfm
 2026-11-20 22:34,4.9,-20.29,-173.39,10,"113 km ESE of Pangai, Tonga",0,,369,us6000ucf0
 2026-11-20 17:53,5.1,-14.84,167.29,95,"32 km NE of Port-Olry, Vanuatu",0,,400,us6000ucd6
-2026-11-20 14:16,4.7,-31.77,-72.12,10,"91 km W of Illapel, Chile",0,,340,us6000uc9c
 2026-11-20 13:09,5.2,5.41,125.31,83,"17 km W of Sarangani, Philippines",0,,418,us6000uc96
 2026-11-20 10:48,4.7,-24.66,171.19,10,southeast of the Loyalty Islands,0,,340,us6000uc8k
 2026-11-20 10:30,5,-24.75,171.43,10,southeast of the Loyalty Islands,0,,385,us6000uc8g
@@ -315,6 +360,7 @@ time_utc,magnitude,lat,lon,depth_km,place,tsunami_flag,pager_alert,significance,
 2026-11-20 05:17,4.9,-5.22,145.3,98,"54 km W of Madang, Papua New Guinea",0,,370,us6000uc6c
 2026-11-20 02:57,4.8,-31.43,-69.19,114,"24 km ESE of Calingasta, Argentina",0,,356,us6000uc5s
 2026-11-20 00:49,5.6,-24.8,171.19,10,southeast of the Loyalty Islands,0,green,482,us6000uc4v
+2026-11-19 22:27,4.5,-22.9,-174.55,10,"177 km SSE of ‘Ohonua, Tonga",0,,312,us6000udpv
 2026-11-19 21:49,4.5,-6.07,130.62,126,"240 km WSW of Tual, Indonesia",0,,312,us6000uc3v
 2026-11-19 21:11,4.5,11.02,123.18,10,"5 km NNE of Chambrey, Philippines",0,,312,us6000udps
 2026-11-19 20:07,5.3,-55.06,-33.3,10,South Georgia Island region,0,,432,us6000uc2q
@@ -332,20 +378,24 @@ time_utc,magnitude,lat,lon,depth_km,place,tsunami_flag,pager_alert,significance,
 2026-11-19 01:29,4.8,-5.51,35.09,10,"40 km NNE of Kilimatinde, Tanzania",0,,355,us6000ubxa
 2026-11-18 22:06,4.8,15.6,-95.59,35,"42 km SE of El Coyul, Mexico",0,,354,us6000ubwa
 2026-11-18 21:28,5.2,51.41,172.85,10,"161 km S of Attu Station, Alaska",0,,416,us6000ubw3
+2026-11-18 20:41,4.5,-19,169.31,200,"60 km N of Isangel, Vanuatu",0,,312,us6000udh2
 2026-11-18 20:38,4.7,-2.94,146.47,17,"134 km SW of Lorengau, Papua New Guinea",0,,340,us6000ubvu
-2026-11-18 19:21,5.2,-57.95,-146.53,10,Pacific-Antarctic Ridge,0,,416,us6000uc01
+2026-11-18 19:33,4.7,1.64,66.96,10,Carlsberg Ridge,0,,340,us6000udgz
+2026-11-18 19:21,5.2,-57.95,-146.54,10,Pacific-Antarctic Ridge,0,,416,us6000uc01
 2026-11-18 19:14,6,-57.52,-146.87,10,Pacific-Antarctic Ridge,0,green,554,us7000tz37
-2026-11-18 18:46,4.5,-21.41,-68.3,129,"20 km SSW of Ollagüe, Chile",0,,312,us7000tz33
-2026-11-18 18:08,4.8,-5.41,35.08,10,"46 km SE of Ikungi, Tanzania",0,,355,us7000tz2w
-2026-11-18 17:22,5.3,32.3,130.44,10,"7 km NNW of Tsunagi, Japan",0,,436,us7000tz1n
+2026-11-18 18:46,4.5,-21.42,-68.31,129,"22 km SSW of Ollagüe, Chile",0,,312,us7000tz33
+2026-11-18 18:22,4.5,-5.21,34.98,10,"25 km ESE of Ikungi, Tanzania",0,,312,us6000udgx
+2026-11-18 18:08,4.8,-5.42,35.07,10,"45 km SE of Ikungi, Tanzania",0,,355,us7000tz2w
+2026-11-18 17:22,5.3,32.3,130.46,10,"7 km NNW of Tsunagi, Japan",0,,436,us7000tz1n
 2026-11-18 16:06,5.3,12.12,143.96,10,"148 km SSW of Merizo Village, Guam",0,,432,us7000tz1a
-2026-11-18 11:10,4.9,-39.69,-91.5,10,West Chile Rise,0,,369,us7000tyza
-2026-11-18 09:37,5.2,38.72,137.87,10,"86 km NW of Ryōtsu-minato, Japan",0,,416,us7000tyyw
+2026-11-18 11:10,4.9,-40.16,-91.66,10,West Chile Rise,0,,369,us7000tyza
+2026-11-18 09:37,5.3,38.76,137.84,10,"91 km NW of Ryōtsu-minato, Japan",0,,432,us7000tyyw
 2026-11-18 07:21,4.6,4.68,127.36,10,"224 km ESE of Sarangani, Philippines",0,,326,us7000tyyh
 2026-11-18 06:07,5.9,-15.12,-75.96,13,"89 km WNW of San Juan, Peru",0,green,537,us7000tyy8
 2026-11-18 05:25,5.2,0.21,-103.31,10,Galapagos Triple Junction region,0,,416,us7000tyxz
 2026-11-18 05:24,4.7,-8.1,120.35,10,"58 km NNW of Ruteng, Indonesia",0,,340,us7000tyy2
 2026-11-18 05:24,4.5,-8.13,120.62,39,"55 km NNE of Ruteng, Indonesia",0,,312,us6000udgf
+2026-11-18 05:15,4.5,-8.23,120.17,10,"43 km NE of Labuan Bajo, Indonesia",0,,312,us6000udge
 2026-11-18 04:51,4.6,30.41,79.4,10,"3 km WSW of Pīpalkoti, India",0,,326,us6000udgb
 2026-11-18 04:41,5.8,-8.24,120.54,10,"42 km NNE of Ruteng, Indonesia",0,green,518,us7000tyxi
 2026-11-18 04:21,5.1,-8.1,120.61,10,"59 km NNE of Ruteng, Indonesia",0,,400,us7000tyxc
@@ -359,15 +409,15 @@ time_utc,magnitude,lat,lon,depth_km,place,tsunami_flag,pager_alert,significance,
 2026-11-17 22:52,4.6,8.87,40,10,"10 km ESE of Metahāra, Ethiopia",0,,326,us7000tyyp
 2026-11-17 22:13,4.6,80.23,122.84,10,east of Severnaya Zemlya,0,,326,us6000uda9
 2026-11-17 18:15,4.5,-17.64,168.24,10,"13 km NW of Port-Vila, Vanuatu",0,,312,us7000tytz
-2026-11-17 16:35,4.8,-1.67,149.9,10,"141 km NW of Kavieng, Papua New Guinea",0,,354,us7000tyt9
+2026-11-17 16:35,4.7,-1.57,149.88,10,"149 km NW of Kavieng, Papua New Guinea",0,,340,us7000tyt9
 2026-11-17 15:57,4.5,38.44,43.15,10,"10 km WNW of Edremit, Turkey",0,,312,us6000uda1
 2026-11-17 15:49,4.9,51.74,158.39,77,"132 km S of Vilyuchinsk, Russia",0,,369,us7000tyt4
 2026-11-17 15:48,4.9,51.89,157.81,76,"100 km ENE of Ozernovskiy, Russia",0,,369,us7000tyt3
 2026-11-17 14:20,5.2,-32.24,179.83,302,south of the Kermadec Islands,0,,416,us7000tysq
-2026-11-17 12:26,4.5,-10.27,149.58,10,"95 km W of Alotau, Papua New Guinea",0,,312,us7000tysa
-2026-11-17 11:12,4.5,13.48,144.62,107,"8 km WNW of Piti Village, Guam",0,,314,us7000tysm
-2026-11-17 10:32,4.9,40.64,143.75,27,"173 km ENE of Noda, Japan",0,,369,us7000tyrw
-2026-11-17 10:30,4.9,-43.02,171.81,14,"43 km NW of Oxford, New Zealand",0,green,382,us7000tyrv
+2026-11-17 12:26,4.6,-9.89,150.15,10,"57 km NW of Alotau, Papua New Guinea",0,,326,us7000tysa
+2026-11-17 11:12,4.5,13.44,144.64,94,"6 km WSW of Piti Village, Guam",0,,314,us7000tysm
+2026-11-17 10:32,4.9,40.62,143.72,25,"171 km ENE of Noda, Japan",0,,369,us7000tyrw
+2026-11-17 10:30,4.9,-43.03,171.75,12,"46 km NW of Oxford, New Zealand",0,green,382,us7000tyrv
 2026-11-17 05:47,4.5,-26.5,-177.4,150,south of the Fiji Islands,0,,312,us7000tyqz
 2026-11-17 03:52,4.9,-14.91,167.35,116,"32 km ENE of Port-Olry, Vanuatu",0,,369,us7000tyqi
 2026-11-17 02:00,5,-11.52,162.49,10,"133 km SSE of Kirakira, Solomon Islands",0,,385,us7000tyq5
@@ -385,7 +435,8 @@ time_utc,magnitude,lat,lon,depth_km,place,tsunami_flag,pager_alert,significance,
 2026-11-16 13:32,4.6,26.99,129.65,10,"104 km SE of Isen, Japan",0,,326,us7000tyjz
 2026-11-16 13:30,4.8,13.38,50.8,10,"156 km N of Caluula, Somalia",0,,354,us7000tyjy
 2026-11-16 13:25,4.5,49.92,155.94,80,"85 km S of Severo-Kuril’sk, Russia",0,,312,us7000tyjx
-2026-11-16 07:14,5,4.78,125.43,10,"68 km S of Sarangani, Philippines",0,,385,us7000tyil
+2026-11-16 08:01,4.5,-7.18,155.05,10,"107 km SSW of Panguna, Papua New Guinea",0,,312,us6000ud8c
+2026-11-16 07:14,4.9,4.89,125.45,10,"57 km S of Sarangani, Philippines",0,,369,us7000tyil
 2026-11-16 04:24,5.4,37.38,136.71,274,"23 km NW of Anamizu, Japan",0,green,449,us7000tyhr
 2026-11-16 02:57,4.6,13.75,145.79,34,"100 km ENE of Yigo Village, Guam",0,,326,us6000ud85
 2026-11-15 22:38,4.8,52.45,160.5,10,"143 km ESE of Petropavlovsk-Kamchatsky, Russia",0,,354,us7000tygk
@@ -435,69 +486,9 @@ time_utc,magnitude,lat,lon,depth_km,place,tsunami_flag,pager_alert,significance,
 2026-11-13 16:17,5.3,42.19,83.69,10,"82 km NE of Kuqa, China",0,,432,us7000ty14
 2026-11-13 14:12,5.2,-36.44,-97.94,10,West Chile Rise,0,,416,us7000ty0s
 2026-11-13 12:12,4.5,7.56,126.96,35,"42 km ENE of Baculin, Philippines",0,,312,us7000ty0g
-2026-11-13 11:18,4.8,-21.3,-175.85,163,"59 km WSW of Houma, Tonga",0,,354,us7000txzd
-2026-11-13 10:55,4.5,-4.52,-75.33,10,"86 km NNE of Lagunas, Peru",0,,312,us7000txza
-2026-11-13 09:55,4.9,-22.37,173.45,10,southeast of the Loyalty Islands,0,,369,us7000txz3
-2026-11-13 09:40,4.6,8.21,127.2,10,"84 km E of Barcelona, Philippines",0,,326,us7000txz0
+2026-11-13 11:18,4.9,-21.29,-175.53,95,"26 km WSW of Houma, Tonga",0,,369,us7000txzd
+2026-11-13 10:55,4.5,-4.54,-75.27,10,"88 km NNE of Lagunas, Peru",0,,312,us7000txza
+2026-11-13 10:32,4.5,-9.12,-74.34,138,"45 km ESE of Tournavista, Peru",0,,312,us7000txz8
+2026-11-13 09:55,4.9,-22.91,172.9,10,southeast of the Loyalty Islands,0,,369,us7000txz3
+2026-11-13 09:40,4.6,8.28,127.28,10,"93 km E of Barcelona, Philippines",0,,326,us7000txz0
 2026-11-13 08:01,4.6,7.74,-81.51,10,"19 km W of Río Grande, Panama",0,,326,us7000txyr
-2026-11-13 04:49,4.8,-8.29,116.82,10,"28 km NE of Labuan Lombok, Indonesia",0,,355,us7000txy5
-2026-11-13 02:55,4.6,18.92,145.59,215,"Pagan region, Northern Mariana Islands",0,,326,us7000txxy
-2026-11-13 02:26,4.5,-17.86,-178.17,535,"266 km E of Levuka, Fiji",0,,312,us7000txxv
-2026-11-13 01:12,5,-6.93,22.75,10,"78 km W of Mwene-Ditu, Democratic Republic of the Congo",0,,385,us7000txxl
-2026-11-13 00:05,5.2,34.73,24.86,38,"35 km S of Moíres, Greece",0,,417,us7000txx9
-2026-11-12 22:04,5.8,-1.61,149.85,10,"149 km NW of Kavieng, Papua New Guinea",0,green,518,us7000txwp
-2026-11-12 21:53,4.6,64.62,-17.87,10,"119 km S of Akureyri, Iceland",0,,326,us7000txwi
-2026-11-12 21:15,4.9,-51.4,139.72,10,western Indian-Antarctic Ridge,0,,369,us7000txyl
-2026-11-12 21:09,5.1,-51.46,139.73,10,western Indian-Antarctic Ridge,0,,400,us7000txw9
-2026-11-12 20:03,4.7,27.24,104.16,10,"43 km N of Weining, China",0,,340,us7000txvw
-2026-11-12 19:14,4.7,-8.28,116.99,10,"43 km ENE of Labuan Lombok, Indonesia",0,,340,us7000txvi
-2026-11-12 18:01,4.6,35.01,142.54,10,"175 km ESE of Hasaki, Japan",0,,326,us7000txv3
-2026-11-12 14:58,4.5,1.12,126.16,50,"119 km ESE of Bitung, Indonesia",0,,312,us7000txtd
-2026-11-12 13:27,4.5,35.74,140.8,42,"2 km WNW of Hasaki, Japan",0,,312,us7000txsr
-2026-11-12 11:16,4.7,-8.03,120.94,10,"82 km NE of Ruteng, Indonesia",0,,340,us7000txs5
-2026-11-12 08:17,4.5,44.45,-129.63,10,off the coast of Oregon,0,,312,us7000txrk
-2026-11-12 04:07,4.9,40.41,143.65,29,"159 km ENE of Noda, Japan",0,,369,us7000txqx
-2026-11-12 03:45,5.4,-59,-25.8,90,South Sandwich Islands region,0,green,449,us7000txqr
-2026-11-12 01:18,4.8,50.52,156.46,76,"29 km SE of Severo-Kuril’sk, Russia",0,,354,us7000txqa
-2026-11-11 23:00,4.6,27.96,87.86,10,"81 km NW of Mangan, India",0,,328,us7000txpk
-2026-11-11 22:03,4.9,-7.97,-13.57,10,"93 km E of Georgetown, Saint Helena",0,,369,us7000txpa
-2026-11-11 20:45,4.5,-19.67,-69.27,112,"42 km SSE of Camiña, Chile",0,,312,us7000txni
-2026-11-11 19:50,4.5,-23.47,-179.64,528,south of the Fiji Islands,0,,312,us7000txmx
-2026-11-11 19:21,4.9,-41.55,-74.21,19,"48 km NW of Ancud, Chile",0,,371,us7000txmq
-2026-11-11 18:37,4.5,-5.54,147.14,216,"131 km N of Lae, Papua New Guinea",0,,312,us6000uc17
-2026-11-11 17:38,5.1,-6.34,154.76,74,"80 km W of Panguna, Papua New Guinea",0,,400,us7000txm8
-2026-11-11 15:39,5.1,-56.04,-27.82,115,South Sandwich Islands region,0,,400,us7000txjg
-2026-11-11 14:46,4.6,-31.4,-69.47,117,"8 km SW of Calingasta, Argentina",0,,326,us7000txjc
-2026-11-11 12:45,4.5,-14.49,167.19,143,"62 km NNE of Port-Olry, Vanuatu",0,,312,us7000txiz
-2026-11-11 12:17,4.7,-2.94,130.47,10,"171 km ENE of Masohi, Indonesia",0,,340,us7000txiw
-2026-11-11 12:10,4.6,-2.96,130.43,10,"166 km ENE of Masohi, Indonesia",0,,326,us7000txiv
-2026-11-11 11:36,4.8,-22.56,-69.15,90,"25 km WSW of Calama, Chile",0,,355,us7000txis
-2026-11-11 11:32,5.1,-7.95,130.39,10,"Pulau Pulau Tanimbar, Indonesia",0,,400,us7000txir
-2026-11-11 10:57,4.6,-17.1,168.2,10,"71 km N of Port-Vila, Vanuatu",0,,326,us7000txil
-2026-11-11 08:47,4.6,34.13,86.52,10,western Xizang,0,,326,us7000txi2
-2026-11-11 08:46,4.5,-5.32,35.05,10,"37 km ESE of Ikungi, Tanzania",0,,312,us7000txi3
-2026-11-11 08:37,4.7,12.9,143.36,137,"147 km WSW of Merizo Village, Guam",0,,340,us7000txi0
-2026-11-11 06:21,5.1,-62.45,155.33,10,Balleny Islands region,0,,400,us7000txhi
-2026-11-11 06:17,4.5,-36.18,53.06,10,South Indian Ocean,0,,312,us7000txhj
-2026-11-11 05:48,4.6,44.33,149.31,47,"150 km SE of Kuril’sk, Russia",0,,326,us7000txh7
-2026-11-11 05:26,5,44.28,149.48,10,"164 km SE of Kuril’sk, Russia",0,,385,us7000txgv
-2026-11-11 05:12,4.6,38.75,14.21,10,"58 km WNW of Leni, Italy",0,,326,us7000txgq
-2026-11-11 03:56,4.6,36.14,142.14,10,"126 km ENE of Hasaki, Japan",0,,326,us7000txgg
-2026-11-11 01:45,4.9,49.13,-127.81,10,"138 km W of Tofino, Canada",1,green,370,us7000txfz
-2026-11-10 22:15,4.5,32.64,119.56,10,"20 km SE of Gaoyou, China",0,,312,us7000txf9
-2026-11-10 22:09,4.6,4.01,97.34,10,"63 km ENE of Blangpidie, Indonesia",0,,326,us7000txf8
-2026-11-10 21:38,4.6,-33.19,-178.42,10,south of the Kermadec Islands,0,,326,us7000tz2n
-2026-11-10 19:54,5,-13.93,165.54,11,"205 km NW of Port-Olry, Vanuatu",0,,385,us7000txea
-2026-11-10 17:36,5.2,-8.73,148.01,127,"24 km W of Popondetta, Papua New Guinea",0,,417,us7000txc0
-2026-11-10 17:36,5.2,-20.73,68.44,10,Mid-Indian Ridge,0,,416,us7000txc3
-2026-11-10 16:27,4.7,5.33,124.86,35,"60 km S of Daliao, Philippines",0,,340,us7000tz2a
-2026-11-10 15:52,4.8,-10.93,165.7,52,"25 km SSW of Lata, Solomon Islands",0,,354,us7000txbj
-2026-11-10 15:51,5.1,-0.93,128.65,10,"134 km ESE of Labuha, Indonesia",0,,400,us7000txbi
-2026-11-10 15:23,4.8,13.62,-90.82,58,"33 km S of Puerto San José, Guatemala",0,,354,us7000txbc
-2026-11-10 14:54,5.5,13.5,-90.88,48,"48 km S of Puerto San José, Guatemala",0,green,473,us7000txb8
-2026-11-10 14:31,4.6,-7.06,106.95,115,"16 km S of Sukabumi, Indonesia",0,,326,us7000txb6
-2026-11-10 13:37,4.6,64.7,-17.37,10,"113 km S of Laugar, Iceland",0,,326,us7000txay
-2026-11-10 10:56,4.5,9.14,126.13,84,"4 km WNW of Buenavista, Philippines",0,,312,us7000tz23
-2026-11-10 08:34,5.1,-0.48,133.02,10,"74 km ENE of Fef, Indonesia",0,,400,us7000tx9z
-2026-11-10 06:43,5.3,35,-35.03,10,northern Mid-Atlantic Ridge,0,,432,us7000tx9n
-2026-11-10 06:36,4.6,34.2,140.11,10,"89 km SSE of Tateyama, Japan",0,,326,us7000tx9i
