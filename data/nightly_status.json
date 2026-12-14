@@ -1,18 +1,18 @@
 {
- "run_utc": "2026-12-13T06:21:49.529Z",
- "run_local": "2026-12-12 22:21",
+ "run_utc": "2026-12-14T06:20:17.151Z",
+ "run_local": "2026-12-13 22:20",
  "results": [
   {
    "id": "earthquakes",
    "ok": true,
-   "rows": 493,
-   "newest": "2026-12-13 01:51"
+   "rows": 488,
+   "newest": "2026-12-14 04:55"
   },
   {
    "id": "local_obs",
    "ok": true,
    "rows": 36,
-   "newest": "2026-12-12 21:30"
+   "newest": "2026-12-13 21:15"
   },
   {
    "id": "local_periods",
@@ -24,44 +24,44 @@
    "id": "local_hourly",
    "ok": true,
    "rows": 216,
-   "newest": "2026-12-18 23:00"
+   "newest": "2026-12-19 23:00"
   },
   {
    "id": "local_tides",
    "ok": true,
    "rows": 192,
-   "newest": "2026-12-16 23:00"
+   "newest": "2026-12-17 23:00"
   },
   {
    "id": "local_hilo",
    "ok": true,
    "rows": 31,
-   "newest": "2026-12-16 20:24"
+   "newest": "2026-12-17 21:12"
   },
   {
    "id": "local_watertemp",
    "ok": true,
    "rows": 72,
-   "newest": "2026-12-12 22:00"
+   "newest": "2026-12-13 22:00"
   },
   {
    "id": "fires_global_grid",
    "ok": true,
-   "rows": 2566,
+   "rows": 2343,
    "newest": "9.5"
   },
   {
    "id": "fires_socal",
    "ok": true,
-   "rows": 138,
-   "newest": "2026-12-12"
+   "rows": 127,
+   "newest": "2026-12-13"
   },
   {
    "id": "space_daily",
    "ok": true,
    "rows": 31,
-   "newest": "2026-12-12",
-   "note": "3 new, 0 values updated"
+   "newest": "2026-12-13",
+   "note": "1 new, 0 values updated"
   },
   {
    "id": "calfire_active",
@@ -71,9 +71,9 @@
   {
    "id": "coral_dhw",
    "ok": true,
-   "rows": 710,
-   "newest": "2026-12-11",
-   "note": "3 new, 0 values updated"
+   "rows": 711,
+   "newest": "2026-12-12",
+   "note": "1 new, 0 values updated"
   },
   {
    "id": "coral_now",
@@ -83,22 +83,24 @@
   },
   {
    "id": "ozone_2026",
-   "ok": false,
-   "error": "https://ozonewatch.gsfc.nasa.gov/meteorology/figures/ozone/to3areas_2026_toms+omi+omps.txt: fetch failed (ETIMEDOUT) (second try after the first: eorology/figures/ozone/to3areas_2026_toms+omi+omps.txt: fetch failed (ETIMEDOUT))"
+   "ok": true,
+   "rows": 170,
+   "newest": "2026-12-31",
+   "note": "0 new, 4 values updated"
   },
   {
    "id": "mjo_daily",
    "ok": true,
    "rows": 150,
-   "newest": "2026-12-08",
-   "note": "3 new days, 4 days revised by the source"
+   "newest": "2026-12-09",
+   "note": "1 new days, 4 days revised by the source"
   },
   {
    "id": "cdec_reservoirs",
    "ok": true,
    "rows": 13,
-   "newest": "2026-12-11",
-   "note": "report of 2026-12-11",
+   "newest": "2026-12-12",
+   "note": "report of 2026-12-12",
    "warning": "no value in the report for SHA, CLE, NML, EXC, FOL (left blank)"
   },
   {
@@ -106,7 +108,7 @@
    "ok": true,
    "rows": 365,
    "newest": "12-31",
-   "note": "0 new, 8 values updated"
+   "note": "0 new, 2 values updated"
   },
   {
    "id": "oni",
@@ -141,14 +143,14 @@
    "ok": true,
    "rows": 575,
    "newest": "2026-11",
-   "note": "0 new, 1 values updated"
+   "note": "0 new, 0 values updated"
   },
   {
    "id": "storm_fixes",
    "ok": true,
-   "rows": 133,
+   "rows": 121,
    "newest": "Xavier",
-   "note": "133 IBTrACS fixes, 109 checked against the old file, 0 existing rows kept (advisories, or storms not in IBTrACS)"
+   "note": "121 IBTrACS fixes, 121 checked against the old file, 0 existing rows kept (advisories, or storms not in IBTrACS)"
   },
   {
    "id": "sst_weekly",
@@ -166,10 +168,8 @@
   },
   {
    "id": "blob_boxes",
-   "ok": true,
-   "rows": 923,
-   "newest": "2026-11",
-   "note": "1 new, 0 values updated"
+   "ok": false,
+   "error": "https://upwell.pfeg.noaa.gov/erddap/griddap/nceiErsstv5.csv?sst[(1991-01-01):1:(last)][(0.0)][(40):1:(50)][(210):1:(224)]: fetch failed (UND_ERR_CONNECT_TIMEOUT) (second try after the first: ast)][(0.0)][(40):1:(50)][(210):1:(224)]: fetch failed (UND_ERR_CONNECT_TIMEOUT))"
   },
   {
    "id": "volcano_alerts_us",
