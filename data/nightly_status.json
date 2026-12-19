@@ -1,18 +1,18 @@
 {
- "run_utc": "2026-12-18T20:27:28.502Z",
- "run_local": "2026-12-18 12:27",
+ "run_utc": "2026-12-19T19:43:57.079Z",
+ "run_local": "2026-12-19 11:43",
  "results": [
   {
    "id": "earthquakes",
    "ok": true,
-   "rows": 495,
-   "newest": "2026-12-18 19:42"
+   "rows": 500,
+   "newest": "2026-12-19 18:29"
   },
   {
    "id": "local_obs",
    "ok": true,
-   "rows": 36,
-   "newest": "2026-12-18 12:05"
+   "rows": 35,
+   "newest": "2026-12-19 10:55"
   },
   {
    "id": "local_periods",
@@ -24,43 +24,43 @@
    "id": "local_hourly",
    "ok": true,
    "rows": 216,
-   "newest": "2026-12-24 23:00"
+   "newest": "2026-12-25 23:00"
   },
   {
    "id": "local_tides",
    "ok": true,
    "rows": 192,
-   "newest": "2026-12-22 23:00"
+   "newest": "2026-12-23 23:00"
   },
   {
    "id": "local_hilo",
    "ok": true,
    "rows": 31,
-   "newest": "2026-12-22 20:58"
+   "newest": "2026-12-23 21:43"
   },
   {
    "id": "local_watertemp",
    "ok": true,
    "rows": 72,
-   "newest": "2026-12-18 12:00"
+   "newest": "2026-12-19 11:00"
   },
   {
    "id": "fires_global_grid",
    "ok": true,
-   "rows": 2316,
+   "rows": 2190,
    "newest": "9.5"
   },
   {
    "id": "fires_socal",
    "ok": true,
    "rows": 160,
-   "newest": "2026-12-18"
+   "newest": "2026-12-19"
   },
   {
    "id": "space_daily",
    "ok": true,
    "rows": 31,
-   "newest": "2026-12-17",
+   "newest": "2026-12-18",
    "note": "1 new, 0 values updated"
   },
   {
@@ -71,8 +71,8 @@
   {
    "id": "coral_dhw",
    "ok": true,
-   "rows": 715,
-   "newest": "2026-12-16",
+   "rows": 716,
+   "newest": "2026-12-17",
    "note": "1 new, 0 values updated"
   },
   {
@@ -86,21 +86,22 @@
    "ok": true,
    "rows": 170,
    "newest": "2026-12-31",
-   "note": "0 new, 143 values updated"
+   "note": "0 new, 2 values updated"
   },
   {
    "id": "mjo_daily",
    "ok": true,
    "rows": 150,
-   "newest": "2026-12-14",
+   "newest": "2026-12-15",
    "note": "1 new days, 4 days revised by the source"
   },
   {
    "id": "cdec_reservoirs",
    "ok": true,
    "rows": 13,
-   "newest": "2026-12-17",
-   "note": "report of 2026-12-17"
+   "newest": "2026-12-18",
+   "note": "report of 2026-12-18",
+   "warning": "no value in the report for EXC (left blank)"
   },
   {
    "id": "seaice_clim",
