@@ -1,18 +1,18 @@
 {
- "run_utc": "2026-12-19T19:43:57.079Z",
- "run_local": "2026-12-19 11:43",
+ "run_utc": "2026-12-20T19:56:52.387Z",
+ "run_local": "2026-12-20 11:56",
  "results": [
   {
    "id": "earthquakes",
    "ok": true,
    "rows": 500,
-   "newest": "2026-12-19 18:29"
+   "newest": "2026-12-20 13:09"
   },
   {
    "id": "local_obs",
    "ok": true,
-   "rows": 35,
-   "newest": "2026-12-19 10:55"
+   "rows": 36,
+   "newest": "2026-12-20 11:30"
   },
   {
    "id": "local_periods",
@@ -24,43 +24,43 @@
    "id": "local_hourly",
    "ok": true,
    "rows": 216,
-   "newest": "2026-12-25 23:00"
+   "newest": "2026-12-26 23:00"
   },
   {
    "id": "local_tides",
    "ok": true,
    "rows": 192,
-   "newest": "2026-12-23 23:00"
+   "newest": "2026-12-24 23:00"
   },
   {
    "id": "local_hilo",
    "ok": true,
    "rows": 31,
-   "newest": "2026-12-23 21:43"
+   "newest": "2026-12-24 22:30"
   },
   {
    "id": "local_watertemp",
    "ok": true,
    "rows": 72,
-   "newest": "2026-12-19 11:00"
+   "newest": "2026-12-20 11:00"
   },
   {
    "id": "fires_global_grid",
    "ok": true,
-   "rows": 2190,
+   "rows": 2382,
    "newest": "9.5"
   },
   {
    "id": "fires_socal",
    "ok": true,
-   "rows": 160,
+   "rows": 133,
    "newest": "2026-12-19"
   },
   {
    "id": "space_daily",
    "ok": true,
    "rows": 31,
-   "newest": "2026-12-18",
+   "newest": "2026-12-19",
    "note": "1 new, 0 values updated"
   },
   {
@@ -71,8 +71,8 @@
   {
    "id": "coral_dhw",
    "ok": true,
-   "rows": 716,
-   "newest": "2026-12-17",
+   "rows": 717,
+   "newest": "2026-12-18",
    "note": "1 new, 0 values updated"
   },
   {
@@ -83,24 +83,22 @@
   },
   {
    "id": "ozone_2026",
-   "ok": true,
-   "rows": 170,
-   "newest": "2026-12-31",
-   "note": "0 new, 2 values updated"
+   "ok": false,
+   "error": "https://ozonewatch.gsfc.nasa.gov/meteorology/figures/ozone/to3areas_2026_toms+omi+omps.txt: fetch failed (ETIMEDOUT) (second try after the first: eorology/figures/ozone/to3areas_2026_toms+omi+omps.txt: fetch failed (ETIMEDOUT))"
   },
   {
    "id": "mjo_daily",
    "ok": true,
    "rows": 150,
-   "newest": "2026-12-15",
+   "newest": "2026-12-16",
    "note": "1 new days, 4 days revised by the source"
   },
   {
    "id": "cdec_reservoirs",
    "ok": true,
    "rows": 13,
-   "newest": "2026-12-18",
-   "note": "report of 2026-12-18",
+   "newest": "2026-12-19",
+   "note": "report of 2026-12-19",
    "warning": "no value in the report for EXC (left blank)"
   },
   {
@@ -126,10 +124,8 @@
   },
   {
    "id": "planet_monthly",
-   "ok": true,
-   "rows": 1763,
-   "newest": "2026-11",
-   "note": "0 new, 0 values updated"
+   "ok": false,
+   "error": "https://data.giss.nasa.gov/gistemp/tabledata_v4/GLB.Ts+dSST.csv: fetch failed (ETIMEDOUT) (second try after the first: ata.giss.nasa.gov/gistemp/tabledata_v4/GLB.Ts+dSST.csv: fetch failed (ETIMEDOUT))"
   },
   {
    "id": "sunspots_monthly",
@@ -148,9 +144,9 @@
   {
    "id": "storm_fixes",
    "ok": true,
-   "rows": 119,
+   "rows": 116,
    "newest": "Yani",
-   "note": "119 IBTrACS fixes, 119 checked against the old file, 0 existing rows kept (advisories, or storms not in IBTrACS)"
+   "note": "116 IBTrACS fixes, 116 checked against the old file, 0 existing rows kept (advisories, or storms not in IBTrACS)"
   },
   {
    "id": "sst_weekly",
