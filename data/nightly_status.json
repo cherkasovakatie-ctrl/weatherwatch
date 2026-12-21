@@ -1,18 +1,18 @@
 {
- "run_utc": "2026-12-20T19:56:52.387Z",
- "run_local": "2026-12-20 11:56",
+ "run_utc": "2026-12-21T22:56:53.325Z",
+ "run_local": "2026-12-21 14:56",
  "results": [
   {
    "id": "earthquakes",
    "ok": true,
-   "rows": 500,
-   "newest": "2026-12-20 13:09"
+   "rows": 499,
+   "newest": "2026-12-21 20:47"
   },
   {
    "id": "local_obs",
    "ok": true,
-   "rows": 36,
-   "newest": "2026-12-20 11:30"
+   "rows": 35,
+   "newest": "2026-12-21 13:55"
   },
   {
    "id": "local_periods",
@@ -24,44 +24,44 @@
    "id": "local_hourly",
    "ok": true,
    "rows": 216,
-   "newest": "2026-12-26 23:00"
+   "newest": "2026-12-27 23:00"
   },
   {
    "id": "local_tides",
    "ok": true,
    "rows": 192,
-   "newest": "2026-12-24 23:00"
+   "newest": "2026-12-25 23:00"
   },
   {
    "id": "local_hilo",
    "ok": true,
    "rows": 31,
-   "newest": "2026-12-24 22:30"
+   "newest": "2026-12-25 23:18"
   },
   {
    "id": "local_watertemp",
    "ok": true,
-   "rows": 72,
-   "newest": "2026-12-20 11:00"
+   "rows": 71,
+   "newest": "2026-12-21 14:00"
   },
   {
    "id": "fires_global_grid",
    "ok": true,
-   "rows": 2382,
+   "rows": 2345,
    "newest": "9.5"
   },
   {
    "id": "fires_socal",
    "ok": true,
-   "rows": 133,
-   "newest": "2026-12-19"
+   "rows": 122,
+   "newest": "2026-12-21"
   },
   {
    "id": "space_daily",
    "ok": true,
    "rows": 31,
-   "newest": "2026-12-19",
-   "note": "1 new, 0 values updated"
+   "newest": "2026-12-21",
+   "note": "2 new, 0 values updated"
   },
   {
    "id": "calfire_active",
@@ -71,8 +71,8 @@
   {
    "id": "coral_dhw",
    "ok": true,
-   "rows": 717,
-   "newest": "2026-12-18",
+   "rows": 718,
+   "newest": "2026-12-19",
    "note": "1 new, 0 values updated"
   },
   {
@@ -90,16 +90,15 @@
    "id": "mjo_daily",
    "ok": true,
    "rows": 150,
-   "newest": "2026-12-16",
+   "newest": "2026-12-17",
    "note": "1 new days, 4 days revised by the source"
   },
   {
    "id": "cdec_reservoirs",
    "ok": true,
    "rows": 13,
-   "newest": "2026-12-19",
-   "note": "report of 2026-12-19",
-   "warning": "no value in the report for EXC (left blank)"
+   "newest": "2026-12-20",
+   "note": "report of 2026-12-20"
   },
   {
    "id": "seaice_clim",
@@ -144,16 +143,16 @@
   {
    "id": "storm_fixes",
    "ok": true,
-   "rows": 116,
+   "rows": 111,
    "newest": "Yani",
-   "note": "116 IBTrACS fixes, 116 checked against the old file, 0 existing rows kept (advisories, or storms not in IBTrACS)"
+   "note": "111 IBTrACS fixes, 111 checked against the old file, 0 existing rows kept (advisories, or storms not in IBTrACS)"
   },
   {
    "id": "sst_weekly",
    "ok": true,
-   "rows": 2363,
-   "newest": "2026-12-09",
-   "note": "0 new, 0 values updated"
+   "rows": 2364,
+   "newest": "2026-12-16",
+   "note": "1 new, 3 values updated"
   },
   {
    "id": "sst_monthly",
