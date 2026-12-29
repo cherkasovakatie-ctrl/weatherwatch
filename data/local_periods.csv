@@ -1,15 +1,15 @@
 period,start,temp_f,precip_chance,wind,forecast,is_day
-This Afternoon,2026-12-27 12:00,75,0,5 to 10 mph N,Sunny,True
-Tonight,2026-12-27 18:00,44,0,5 to 10 mph N,Partly Cloudy,False
-Monday,2026-12-28 06:00,70,83,0 to 10 mph NE,Mostly Cloudy then Light Rain,True
-Monday Night,2026-12-28 18:00,46,89,0 to 10 mph SW,Light Rain,False
-Tuesday,2026-12-29 06:00,62,38,0 to 5 mph NW,Chance Light Rain,True
-Tuesday Night,2026-12-29 18:00,50,88,5 to 10 mph S,Light Rain,False
-Wednesday,2026-12-30 06:00,62,97,10 to 15 mph SSE,Rain,True
-Wednesday Night,2026-12-30 18:00,52,99,15 mph SSE,Rain,False
-Thursday,2026-12-31 06:00,64,99,15 to 20 mph SSE,Rain,True
-Thursday Night,2026-12-31 18:00,51,99,15 to 20 mph S,Rain,False
-New Year's Day,2027-01-01 06:00,61,98,15 to 20 mph SSW,Rain,True
-Friday Night,2027-01-01 18:00,41,76,5 to 15 mph WNW,Rain,False
-Saturday,2027-01-02 06:00,62,20,0 to 5 mph NNW,Slight Chance Light Rain then Sunny,True
-Saturday Night,2027-01-02 18:00,40,2,5 mph NNW,Mostly Clear,False
+This Afternoon,2026-12-28 16:00,70,62,5 mph SSW,Light Rain Likely,True
+Tonight,2026-12-28 18:00,46,85,0 to 5 mph SSW,Light Rain,False
+Tuesday,2026-12-29 06:00,62,41,0 to 10 mph SSW,Mostly Cloudy then Chance Light Rain,True
+Tuesday Night,2026-12-29 18:00,50,73,5 to 10 mph SSE,Light Rain Likely,False
+Wednesday,2026-12-30 06:00,61,99,10 to 15 mph SSE,Rain,True
+Wednesday Night,2026-12-30 18:00,52,98,10 to 15 mph SSE,Rain,False
+Thursday,2026-12-31 06:00,64,98,10 to 20 mph S,Rain,True
+Thursday Night,2026-12-31 18:00,51,99,10 to 15 mph S,Rain,False
+New Year's Day,2027-01-01 06:00,61,99,15 to 20 mph SSE,Rain,True
+Friday Night,2027-01-01 18:00,45,96,5 to 15 mph WSW,Rain,False
+Saturday,2027-01-02 06:00,62,15,0 to 5 mph NW,Slight Chance Light Rain then Mostly Sunny,True
+Saturday Night,2027-01-02 18:00,41,1,0 to 5 mph N,Mostly Clear,False
+Sunday,2027-01-03 06:00,61,21,0 to 5 mph E,Sunny then Slight Chance Light Rain,True
+Sunday Night,2027-01-03 18:00,46,50,0 to 5 mph ENE,Chance Light Rain,False
