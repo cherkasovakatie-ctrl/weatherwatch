@@ -1,66 +1,66 @@
 {
- "run_utc": "2026-12-30T21:58:44.410Z",
- "run_local": "2026-12-30 13:58",
+ "run_utc": "2026-12-31T21:49:35.389Z",
+ "run_local": "2026-12-31 13:49",
  "results": [
   {
    "id": "earthquakes",
    "ok": true,
-   "rows": 461,
-   "newest": "2026-12-30 21:24"
+   "rows": 450,
+   "newest": "2026-12-31 13:02"
   },
   {
    "id": "local_obs",
    "ok": true,
-   "rows": 36,
-   "newest": "2026-12-30 13:35"
+   "rows": 37,
+   "newest": "2026-12-31 13:15"
   },
   {
    "id": "local_periods",
    "ok": true,
    "rows": 14,
-   "newest": "Tuesday Night"
+   "newest": "Wednesday Night"
   },
   {
    "id": "local_hourly",
    "ok": true,
    "rows": 216,
-   "newest": "2027-01-05 23:00"
+   "newest": "2027-01-06 23:00"
   },
   {
    "id": "local_tides",
    "ok": true,
    "rows": 192,
-   "newest": "2027-01-03 23:00"
+   "newest": "2027-01-04 23:00"
   },
   {
    "id": "local_hilo",
    "ok": true,
    "rows": 31,
-   "newest": "2027-01-03 20:16"
+   "newest": "2027-01-04 20:49"
   },
   {
    "id": "local_watertemp",
    "ok": true,
    "rows": 72,
-   "newest": "2026-12-30 13:00"
+   "newest": "2026-12-31 13:00"
   },
   {
    "id": "fires_global_grid",
    "ok": true,
-   "rows": 2311,
+   "rows": 2344,
    "newest": "9.5"
   },
   {
    "id": "fires_socal",
    "ok": true,
-   "rows": 80,
-   "newest": "2026-12-30"
+   "rows": 62,
+   "newest": "2026-12-31"
   },
   {
    "id": "space_daily",
    "ok": true,
    "rows": 31,
-   "newest": "2026-12-30",
+   "newest": "2026-12-31",
    "note": "1 new, 5 values updated"
   },
   {
@@ -71,8 +71,8 @@
   {
    "id": "coral_dhw",
    "ok": true,
-   "rows": 728,
-   "newest": "2026-12-29",
+   "rows": 729,
+   "newest": "2026-12-30",
    "note": "1 new, 0 values updated"
   },
   {
@@ -92,15 +92,15 @@
    "id": "mjo_daily",
    "ok": true,
    "rows": 150,
-   "newest": "2026-12-26",
+   "newest": "2026-12-27",
    "note": "1 new days, 4 days revised by the source"
   },
   {
    "id": "cdec_reservoirs",
    "ok": true,
    "rows": 13,
-   "newest": "2026-12-29",
-   "note": "report of 2026-12-29",
+   "newest": "2026-12-30",
+   "note": "report of 2026-12-30",
    "warning": "no value in the report for EXC (left blank)"
   },
   {
@@ -126,10 +126,8 @@
   },
   {
    "id": "planet_monthly",
-   "ok": true,
-   "rows": 1763,
-   "newest": "2026-11",
-   "note": "0 new, 0 values updated"
+   "ok": false,
+   "error": "https://gml.noaa.gov/webdata/ccgg/trends/co2/co2_mm_mlo.csv: fetch failed (ETIMEDOUT) (second try after the first: ://gml.noaa.gov/webdata/ccgg/trends/co2/co2_mm_mlo.csv: fetch failed (ETIMEDOUT))"
   },
   {
    "id": "sunspots_monthly",
@@ -157,7 +155,7 @@
    "ok": true,
    "rows": 2365,
    "newest": "2026-12-23",
-   "note": "0 new, 1 values updated"
+   "note": "0 new, 0 values updated"
   },
   {
    "id": "sst_monthly",
@@ -168,10 +166,8 @@
   },
   {
    "id": "blob_boxes",
-   "ok": true,
-   "rows": 923,
-   "newest": "2026-11",
-   "note": "0 new, 0 values updated"
+   "ok": false,
+   "error": "https://upwell.pfeg.noaa.gov/erddap/griddap/nceiErsstv5.csv?sst[(1991-01-01):1:(last)][(0.0)][(40):1:(50)][(210):1:(224)]: HTTP 403"
   },
   {
    "id": "volcano_alerts_us",
