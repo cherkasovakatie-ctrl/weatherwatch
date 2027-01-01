@@ -1,5 +1,5 @@
 reef,date,sst,hotspot,dhw,alert,dhw_peak_2026,peak_date
-Florida Keys,2026-12-30,25.6,0.0,0.0,No stress,21.6,2026-09-12
-Puerto Rico,2026-12-30,28.2,0.0,8.4,No stress,15.2,2026-11-19
-Galápagos,2026-12-30,30.0,3.9,34.1,Alert 5,34.1,2026-12-30
-Hawaii,2026-12-30,25.1,0.0,0.0,No stress,0.1,2026-09-17
+Florida Keys,2026-12-31,25.8,0.0,0.0,No stress,0.0,2026-12-31
+Puerto Rico,2026-12-31,28.2,0.0,8.2,No stress,8.2,2026-12-31
+Galápagos,2026-12-31,29.6,3.8,34.4,Alert 5,34.4,2026-12-31
+Hawaii,2026-12-31,24.7,0.0,0.0,No stress,0.0,2026-12-31

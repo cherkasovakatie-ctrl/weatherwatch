@@ -1,15 +1,15 @@
 period,start,temp_f,precip_chance,wind,forecast,is_day
-This Afternoon,2026-12-31 13:00,64,100,5 to 10 mph S,Light Rain,True
-Tonight,2026-12-31 18:00,52,100,5 to 15 mph SSE,Rain,False
-New Year's Day,2027-01-01 06:00,63,100,10 to 20 mph SSE,Rain,True
-Friday Night,2027-01-01 18:00,45,100,5 to 10 mph SSW,Rain,False
-Saturday,2027-01-02 06:00,63,4,0 to 5 mph WNW,Sunny,True
-Saturday Night,2027-01-02 18:00,40,2,0 to 5 mph NNW,Partly Cloudy,False
-Sunday,2027-01-03 06:00,61,64,0 to 5 mph ESE,Light Rain Likely,True
-Sunday Night,2027-01-03 18:00,46,64,0 to 5 mph ESE,Light Rain Likely,False
-Monday,2027-01-04 06:00,65,29,0 to 5 mph ESE,Chance Light Rain,True
-Monday Night,2027-01-04 18:00,48,28,0 to 5 mph E,Chance Light Rain then Mostly Cloudy,False
-Tuesday,2027-01-05 06:00,69,4,0 to 5 mph N,Mostly Sunny,True
-Tuesday Night,2027-01-05 18:00,47,1,5 mph NNW,Partly Cloudy,False
-Wednesday,2027-01-06 06:00,73,2,0 to 5 mph NW,Sunny,True
-Wednesday Night,2027-01-06 18:00,50,8,0 to 5 mph NNW,Partly Cloudy,False
+New Year's Day,2027-01-01 14:00,63,100,10 to 15 mph SSE,Rain,True
+Tonight,2027-01-01 18:00,43,96,0 to 10 mph NE,Rain,False
+Saturday,2027-01-02 06:00,61,2,0 to 10 mph NW,Sunny,True
+Saturday Night,2027-01-02 18:00,39,6,0 to 10 mph NNE,Partly Cloudy,False
+Sunday,2027-01-03 06:00,59,95,0 to 5 mph SE,Light Rain,True
+Sunday Night,2027-01-03 18:00,46,95,5 mph ESE,Light Rain,False
+Monday,2027-01-04 06:00,63,50,5 mph ESE,Chance Light Rain,True
+Monday Night,2027-01-04 18:00,48,37,0 to 5 mph E,Chance Light Rain,False
+Tuesday,2027-01-05 06:00,68,12,0 to 5 mph NNE,Partly Sunny,True
+Tuesday Night,2027-01-05 18:00,48,0,0 to 5 mph NW,Partly Cloudy,False
+Wednesday,2027-01-06 06:00,71,2,0 to 5 mph NW,Mostly Sunny,True
+Wednesday Night,2027-01-06 18:00,50,40,0 to 5 mph NW,Partly Cloudy then Chance Light Rain,False
+Thursday,2027-01-07 06:00,70,40,0 to 5 mph W,Chance Light Rain,True
+Thursday Night,2027-01-07 18:00,48,8,0 to 5 mph NW,Mostly Clear,False
